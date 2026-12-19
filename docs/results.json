@@ -1,0 +1,226 @@
+{
+  "split": {
+    "train": 727,
+    "validation": 50,
+    "test": 50
+  },
+  "return_unit": "percentage points",
+  "closing": {
+    "ANN": {
+      "mae": 11.2711,
+      "rmse": 16.2355,
+      "r2": 0.4824,
+      "balanced_direction": 0.7333,
+      "direction": 0.76,
+      "brier": 0.1551,
+      "coverage": 0.96,
+      "validation_mae": 12.7502,
+      "test_mae": 9.792
+    },
+    "Fusion": {
+      "mae": 11.3802,
+      "rmse": 15.7574,
+      "r2": 0.5124,
+      "balanced_direction": 0.74,
+      "direction": 0.79,
+      "brier": 0.1488,
+      "coverage": 0.96,
+      "validation_mae": 13.0366,
+      "test_mae": 9.7239
+    }
+  },
+  "demand_free": {
+    "ANN": {
+      "mae": 18.1814,
+      "rmse": 26.7569,
+      "r2": -0.4059,
+      "balanced_direction": 0.5,
+      "direction": 0.59,
+      "brier": 0.2026,
+      "coverage": 0.86,
+      "validation_mae": 19.0354,
+      "test_mae": 17.3274
+    },
+    "Fusion": {
+      "mae": 17.2679,
+      "rmse": 25.4847,
+      "r2": -0.2754,
+      "balanced_direction": 0.5,
+      "direction": 0.61,
+      "brier": 0.2053,
+      "coverage": 0.87,
+      "validation_mae": 18.2851,
+      "test_mae": 16.2508
+    }
+  },
+  "daily": {
+    "Day 1": {
+      "mae": 13.1193,
+      "validation_mae": 13.8593,
+      "test_mae": 12.3794,
+      "rmse": 17.8862,
+      "r2": 0.3718,
+      "direction": 0.73,
+      "balanced_direction": 0.62
+    },
+    "Day 2": {
+      "mae": 12.5491,
+      "validation_mae": 13.4243,
+      "test_mae": 11.6739,
+      "rmse": 17.0832,
+      "r2": 0.4269,
+      "direction": 0.75,
+      "balanced_direction": 0.6467
+    },
+    "Day 3": {
+      "mae": 11.4631,
+      "validation_mae": 13.0493,
+      "test_mae": 9.8769,
+      "rmse": 15.7265,
+      "r2": 0.5143,
+      "direction": 0.78,
+      "balanced_direction": 0.7067
+    }
+  },
+  "blends": {
+    "Closing": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "metrics": {
+        "mae": 10.735,
+        "validation_mae": 11.859,
+        "test_mae": 9.611,
+        "rmse": 15.4686,
+        "r2": 0.5301,
+        "direction": 0.77,
+        "balanced_direction": 0.7
+      }
+    },
+    "Day 1": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "metrics": {
+        "mae": 12.35,
+        "validation_mae": 13.4794,
+        "test_mae": 11.2206,
+        "rmse": 17.2778,
+        "r2": 0.4138,
+        "direction": 0.75,
+        "balanced_direction": 0.58
+      }
+    },
+    "Day 2": {
+      "weights": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "metrics": {
+        "mae": 11.9076,
+        "validation_mae": 13.101,
+        "test_mae": 10.7143,
+        "rmse": 16.3977,
+        "r2": 0.472,
+        "direction": 0.74,
+        "balanced_direction": 0.6133
+      }
+    },
+    "Day 3": {
+      "weights": [
+        0.25,
+        0.75,
+        0.0
+      ],
+      "metrics": {
+        "mae": 10.9257,
+        "validation_mae": 12.0753,
+        "test_mae": 9.7761,
+        "rmse": 14.997,
+        "r2": 0.5583,
+        "direction": 0.8,
+        "balanced_direction": 0.7333
+      }
+    }
+  },
+  "direction": {
+    "Closing": {
+      "method": "gradient boosting",
+      "threshold": 0.5,
+      "validation": 0.9,
+      "test": 0.74,
+      "overall": 0.82,
+      "balanced": 0.7867,
+      "prior_test": 0.66
+    },
+    "Day 1": {
+      "method": "price sign",
+      "threshold": 0.5,
+      "validation": 0.78,
+      "test": 0.72,
+      "overall": 0.75,
+      "balanced": 0.58,
+      "prior_test": 0.72
+    },
+    "Day 2": {
+      "method": "price sign",
+      "threshold": 0.5,
+      "validation": 0.84,
+      "test": 0.64,
+      "overall": 0.74,
+      "balanced": 0.6133,
+      "prior_test": 0.64
+    },
+    "Day 3": {
+      "method": "ensemble",
+      "threshold": 0.5,
+      "validation": 0.92,
+      "test": 0.72,
+      "overall": 0.82,
+      "balanced": 0.8,
+      "prior_test": 0.72
+    }
+  },
+  "chat": {
+    "cases": 16,
+    "passed": 16,
+    "reference_page_hits": 8,
+    "reference_page_cases": 8,
+    "median_seconds": 0.08631879999302328
+  },
+  "deepeval": {
+    "previous": {
+      "AnswerRelevancyMetric": {
+        "mean": 0.98932,
+        "n": 200
+      },
+      "FaithfulnessMetric": {
+        "mean": 0.84192,
+        "n": 200
+      },
+      "ContextualRelevancyMetric": {
+        "mean": 0.56381,
+        "n": 200
+      }
+    },
+    "grounded": {
+      "AnswerRelevancyMetric": {
+        "mean": 0.93781,
+        "n": 200
+      },
+      "FaithfulnessMetric": {
+        "mean": 0.88602,
+        "n": 200
+      },
+      "ContextualRelevancyMetric": {
+        "mean": 0.7976,
+        "n": 200
+      }
+    }
+  }
+}

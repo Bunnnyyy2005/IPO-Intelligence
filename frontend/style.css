@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#0a2536,transparent 58%),#050a12;color:#dff6ff;font:15px/1.6 system-ui;min-height:100vh}header,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:15px 5%;background:#071321;border-bottom:1px solid #193b52;margin-bottom:48px}strong{font-size:21px}strong span,label,a,h2,b,.on{color:#00d9ff}strong span{font-size:26px}main{margin:auto;width:min(92%,1240px)}h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.045em;margin:4px 0 24px}h2{font-size:19px;margin:0 0 14px}p,small,footer{color:#94b8cd}small,label{font-size:12px;letter-spacing:.055em}article,.tile{background:#0d1b2a;border:1px solid #193b52;border-radius:14px;padding:22px;margin-bottom:20px;overflow:auto}button,select,input{background:#081321;color:#c2e9fa;border:1px solid #21506a;border-radius:8px;padding:11px;font:inherit;max-width:100%}input:not([type=checkbox]),select{width:100%;margin:5px 0 12px}input[type=checkbox]{accent-color:#00d9ff}button,summary{cursor:pointer}button:hover,.on{border-color:#00d9ff;box-shadow:0 0 14px #00d9ff22}.primary{color:#021824;background:#00d9ff;font-weight:700;width:100%}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.tile b{display:block;font-size:26px}.line{margin:4px 0 14px}#search{max-width:360px}.columns{display:grid;grid-template-columns:335px minmax(0,1fr);gap:20px;align-items:start}table{width:100%;border-collapse:collapse;text-align:left}th{color:#94b8cd;font-size:12px;text-transform:uppercase}td,th{padding:14px 10px;border-bottom:1px solid #193b52}summary{color:#71dafa}details{margin:12px 0}footer{margin:45px 0;font-size:13px}svg{width:100%;height:auto}pre{white-space:pre-wrap;font:inherit}#fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}#fields label:nth-child(-n+2){grid-column:1/-1}#fields label{min-width:0}@media(max-width:800px){header,.line{flex-wrap:wrap}header small{display:none}.columns{display:block}header{margin-bottom:22px}nav{gap:5px}button{padding:9px}.grid{gap:6px}.tile{padding:12px}}@media print{header,#entry,#conversation,button,footer{display:none}.columns{display:block}*{color:black!important;background:white!important;overflow:visible!important}}
+
+.issuer{padding:5px 0;text-align:left;color:#00d9ff;background:transparent;border:0}.issuer:hover{text-decoration:underline}#terms .tile{padding:12px;margin:0;background:#081321}#terms .tile b{font-size:16px;overflow-wrap:anywhere}#terms small{display:block;margin:8px 0 14px}#terms .grid small{margin:0 0 5px}#terms .line h2{margin:0}#terms .grid{gap:8px}
+
+#forecast{scroll-margin-top:18px}
+.download{background:#00d9ff;color:#041623;padding:9px 14px;font-weight:700;text-decoration:none;border-radius:7px}
+.paper{max-width:795px;margin:10px auto 16px;padding:clamp(24px,7vw,94px);color:#151515;background:white;font:14px/1.38 Arial,sans-serif;overflow-wrap:anywhere}
+.paper h2{font:700 19px Arial,sans-serif;letter-spacing:0;color:#090909;margin:0 0 8px}
+.paper p{color:inherit;margin:0 0 21px}.paper a{color:#075687}.paper>div{break-inside:avoid}
+.progress{display:flex;gap:15px;align-items:center;padding:12px 0}.progress p{margin:4px 0 0}
+.progress span{width:24px;height:24px;border:3px solid #184361;border-top-color:#00d9ff;border-radius:50%;animation:spin .85s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.progress span{animation:none}}
+@media print{.columns>article,#terms,#report,#forecast>.line,#what{display:none}#forecast,.paper{border:0;padding:0}.paper{font-size:10pt}.paper h2{font-size:14pt}}
+
+[hidden]{display:none!important}header{flex-wrap:wrap;margin-bottom:25px}
+#alerts{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:15px 20px;background:#0d1b2a;border:1px solid #193b52;border-radius:14px;margin-bottom:28px}
+#alerts label{display:block;font-size:16px;letter-spacing:0;font-weight:650;margin:0}
+#alerts small{display:block;letter-spacing:0}
+.alertFields{display:flex;gap:8px;align-items:center;flex:1 1 310px;max-width:420px}
+#email{flex:1;min-width:0;margin:0}
+#subscribe{width:auto;margin:0;white-space:nowrap}
+#feedback{width:100%;margin:0;color:#7fe6ff}
+@media(max-width:500px){#alerts{padding:12px}.alertFields{max-width:none}#subscribe{padding:10px}}

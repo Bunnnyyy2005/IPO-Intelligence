@@ -1,0 +1,15 @@
+{$IPO_HOST} {
+    request_body {
+        max_size 81MB
+    }
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy no-referrer
+        Cache-Control "private, no-store"
+    }
+    reverse_proxy ipo-api:8015 {
+        header_up -Authorization
+        flush_interval -1
+    }
+}

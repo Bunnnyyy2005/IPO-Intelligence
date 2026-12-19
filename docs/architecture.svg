@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="642" viewBox="0 0 1120 642" role="img" aria-labelledby="title desc">
+<title id="title">IPO Intelligence architecture</title>
+<desc id="desc">The dashboard requests analysis through FastAPI. The data layer supplies the forecasting and evidence services. These feed reports and chat. The scheduler sends qualifying reports through a separate subscriber service.</desc>
+<rect width="1120" height="642" rx="20" fill="#091928"/>
+<g font-family="Arial, sans-serif">
+<text x="36" y="46" fill="#54defa" font-size="17" font-weight="bold" letter-spacing="2">IPO INTELLIGENCE   /   SYSTEM ARCHITECTURE</text>
+<text x="772" y="46" fill="#a7c5db" font-size="17">Azure India South Central</text>
+<g fill="none" stroke="#8bc4de" stroke-width="3">
+<path d="M340 132H399 M389 125L399 132L389 139 M780 132H721 M731 125L721 132L731 139"/>
+<path d="M560 184V222H288V258 M281 248L288 258L295 248 M560 222H832V258 M825 248L832 258L839 248"/>
+<path d="M288 405V451 M281 441L288 451L295 441 M832 405V451 M825 441L832 451L839 441"/>
+<path d="M288 535V573H399 M389 566L399 573L389 580"/>
+</g>
+<rect x="36" y="80" width="304" height="104" rx="12" fill="#204059" stroke="#417493"/>
+<text x="58" y="120" font-weight="bold" font-size="24" fill="#ffffff">Dashboard</text>
+<text x="58" y="157" font-size="19" fill="#d4ebfc">HTML  ·  CSS  ·  JavaScript</text>
+<rect x="400" y="80" width="320" height="104" rx="12" fill="#12546a" stroke="#417493"/>
+<text x="422" y="120" font-weight="bold" font-size="24" fill="#ffffff">FastAPI</text>
+<text x="422" y="157" font-size="19" fill="#d4ebfc">Caddy HTTPS  ·  Job queue</text>
+<rect x="780" y="80" width="304" height="104" rx="12" fill="#204059" stroke="#417493"/>
+<text x="802" y="120" font-weight="bold" font-size="24" fill="#ffffff">Source data</text>
+<text x="802" y="157" font-size="19" fill="#d4ebfc">NSE  ·  SEBI  ·  Archives</text>
+<rect x="36" y="260" width="504" height="145" rx="12" fill="#133d56" stroke="#417493"/>
+<text x="58" y="300" font-weight="bold" font-size="24" fill="#ffffff">Listing forecast</text>
+<text x="58" y="337" font-size="19" fill="#d4ebfc">Offer terms, demand, market and RHP features</text><text x="58" y="373" font-size="19" fill="#6ce7fa">Fusion  ·  DemandGRU  ·  Tree ensemble</text>
+<rect x="580" y="260" width="504" height="145" rx="12" fill="#143d46" stroke="#417493"/>
+<text x="602" y="300" font-weight="bold" font-size="24" fill="#ffffff">Filing research</text>
+<text x="602" y="337" font-size="19" fill="#d4ebfc">Page text, financial rows and issuer graph</text><text x="602" y="373" font-size="19" fill="#6ce7fa">Hybrid retrieval  ·  Calculator  ·  LLMs</text>
+<rect x="36" y="452" width="504" height="82" rx="12" fill="#204059" stroke="#417493"/>
+<text x="58" y="501" font-weight="bold" font-size="24" fill="#ffffff">Return, direction and PDF</text>
+
+<rect x="580" y="452" width="504" height="82" rx="12" fill="#204059" stroke="#417493"/>
+<text x="602" y="501" font-weight="bold" font-size="24" fill="#ffffff">Cited answers and PDF evidence</text>
+
+<rect x="400" y="548" width="684" height="52" rx="12" fill="#184447" stroke="#417493"/>
+<text x="422" y="581" font-weight="bold" font-size="19" fill="#ffffff">3 PM IST  ·  Eligible report  →  Neon opt-in  →  MCP email</text>
+
+</g></svg>

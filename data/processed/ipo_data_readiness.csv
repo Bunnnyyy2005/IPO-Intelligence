@@ -1,0 +1,828 @@
+﻿split,company,listing_date,pdf_header,missing_fields,subscription_close_date,close_day_nifty_vix,complete_21_rows_nifty_vix,shared_listing_date
+train,UTV Software Communications Ltd.,2005-03-17,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gateway Distriparks Ltd.,2005-03-31,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Jaiprakash Hydro-Power Ltd.,2005-04-18,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shringar Cinemas Ltd.,2005-04-29,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Allsec Technologies Ltd.,2005-05-09,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shoppers Stop Ltd.,2005-05-23,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,3I Infotech Ltd.,2005-05-26,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Provogue (India) Ltd.,2005-07-07,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Nectar Lifesciences Ltd.,2005-07-18,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IL&FS Investsmart Ltd.,2005-07-27,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Infrastructure Development Finance Co.Ltd.,2005-08-12,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Amar Remedies Ltd.,2005-09-16,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Suzlon Energy Ltd.,2005-10-19,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Aurionpro Solutions Ltd.,2005-10-25,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bannari Amman Spinning Mills Ltd.,2005-11-14,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bombay Rayon Fashions Ltd.,2005-12-05,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Piramyd Retail Ltd.,2005-12-06,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Everest Kanto Cylinder Ltd.,2005-12-15,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kernex Microsystems (India) Ltd.,2005-12-20,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Repro India Ltd.,2005-12-22,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Punj Lloyd Ltd.,2006-01-06,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Educomp Solutions Ltd.,2006-01-13,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Royal Orchid Hotels Ltd.,2006-02-06,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Jagran Prakashan Ltd.,2006-02-22,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sadbhav Engineering Ltd.,2006-03-01,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gitanjali Gems Ltd.,2006-03-10,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mahindra & Mahindra Financial Services Ltd.,2006-03-17,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,B.L.Kashyap & Sons Ltd.,2006-03-17,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Nitco Tiles Ltd.,2006-03-21,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Solar Explosives Ltd.,2006-04-03,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Uttam Sugar Mills Ltd.,2006-04-10,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kewal Kiran Clothing Ltd.,2006-04-13,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Godawari Power & Ispat Ltd.,2006-04-25,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,R Systems International Ltd.,2006-04-26,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Emkay Share & Stock Brokers Ltd.,2006-04-28,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Plethico Pharmaceuticals Ltd.,2006-05-05,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Lokesh Machines Ltd.,2006-05-05,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Reliance Petroleum Ltd.,2006-05-11,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Unity Infraprojects Ltd.,2006-06-12,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Deccan Aviation Ltd.,2006-06-12,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prime Focus Ltd.,2006-06-20,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Allcargo Global Logistics Ltd.,2006-06-23,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,GMR Infrastructure Ltd.,2006-08-21,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tech Mahindra Ltd.,2006-08-28,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Atlanta Ltd.,2006-09-25,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Action Construction Equipment Ltd.,2006-09-26,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,HOV Services Ltd.,2006-09-27,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gwalior Chemical Industries Ltd.,2006-10-04,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gayatri Projects Ltd.,2006-10-17,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Fiem Industries Ltd.,2006-10-19,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Hanung Toys & Textiles Ltd.,2006-10-20,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,JHS Svendgaard Laboratories Ltd.,2006-10-21,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Global Vectra Helicorp Ltd.,2006-10-27,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Development Credit Bank Ltd.,2006-10-27,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Accel Frontline Ltd.,2006-10-30,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Info Edge (India) Ltd.,2006-11-21,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Parsvnath Developers Ltd.,2006-11-30,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,LT Overseas Ltd.,2006-12-18,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sobha Developers Ltd.,2006-12-20,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ruchira Papers Ltd.,2006-12-20,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ess Dee Aluminium Ltd.,2006-12-28,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Pyramid Saimira Theatre Ltd.,2007-01-05,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shree Ashtavinayak Cine Vision Ltd.,2007-01-10,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Akruti Nirman Ltd.,2007-02-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Pochiraju Industries Ltd.,2007-02-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Technocraft Industries (India) Ltd.,2007-02-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Redington (India) Ltd.,2007-02-15,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,House of Pearl Fashions Ltd.,2007-02-15,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Power Finance Corp.Ltd.,2007-02-23,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,C & C Constructions Ltd.,2007-02-26,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Transwarranty Finance Ltd.,2007-02-26,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,SMS Pharmaceuticals Ltd.,2007-02-28,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Evinix Accessories Ltd.,2007-03-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MindTree Consulting Ltd.,2007-03-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Broadcast Initiatives Ltd.,2007-03-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Oriental Trimex Ltd.,2007-03-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indus Fila Ltd.,2007-03-08,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Idea Cellular Ltd.,2007-03-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mudra Lifestyle Ltd.,2007-03-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Euro Ceramics Ltd.,2007-03-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Raj Television Network Ltd.,2007-03-16,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Abhishek Mills Ltd.,2007-03-19,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,AMD Metplast Ltd.,2007-03-19,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gremach Infrastructure Equipments & Projects Ltd.,2007-04-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Orbit Corp.Ltd.,2007-04-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,ICRA Ltd.,2007-04-13,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Fortis Healthcare Ltd.,2007-05-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Binani Cement Ltd.,2007-05-28,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Insecticides (India) Ltd.,2007-05-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MIC Electronics Ltd.,2007-05-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Nitin Fire Protection Industries Ltd.,2007-06-05,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Time Technoplast Ltd.,2007-06-13,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Decolight Ceramics Ltd.,2007-06-19,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Nelcast Ltd.,2007-06-27,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Vishal Retail Ltd.,2007-07-04,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,DLF Ltd.,2007-07-05,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Roman Tarmat Ltd.,2007-07-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ankit Metal & Power Ltd.,2007-07-10,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Suryachakra Power Corp.Ltd.,2007-07-23,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Allied Digital Services Ltd.,2007-07-25,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Everonn Systems India Ltd.,2007-08-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Simplex Projects Ltd.,2007-08-03,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Alpa Laboratories Ltd.,2007-08-06,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Omnitech InfoSolutions Ltd.,2007-08-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,SEL Manufacturing Co.Ltd.,2007-08-21,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Central Bank of India,2007-08-21,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Asian Granito India Ltd.,2007-08-23,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,TAKE Solutions Ltd.,2007-08-27,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,K.P.R.Mill Ltd.,2007-08-28,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Puravankara Projects Ltd.,2007-08-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Motilal Oswal Financial Services Ltd.,2007-09-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indowind Energy Ltd.,2007-09-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Magnum Ventures Ltd.,2007-09-20,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kaveri Seed Co.Ltd.,2007-10-04,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Power Grid Corp.of India Ltd.,2007-10-05,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Koutons Retail India Ltd.,2007-10-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Supreme Infrastructure India Ltd.,2007-10-18,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Maytas Infra Ltd.,2007-10-25,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Empee Distilleries Ltd.,2007-11-26,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Renaissance Jewellery Ltd.,2007-12-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Edelweiss Capital Ltd.,2007-12-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kolte-Patil Developers Ltd.,2007-12-13,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kaushalya Infrastructure Development Corp.Ltd.,2007-12-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Jyothy Laboratories Ltd.,2007-12-19,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Brigade Enterprises Ltd.,2007-12-31,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,eClerx Services Ltd.,2007-12-31,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,BGR Energy Systems Ltd.,2008-01-03,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Future Capital Holdings Ltd.,2008-02-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Reliance Power Ltd.,2008-02-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,J.Kumar Infraprojects Ltd.,2008-02-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Cords Cable Industries Ltd.,2008-02-13,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,KNR Constructions Ltd.,2008-02-18,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shriram EPC Ltd.,2008-02-20,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tulsi Extrusions Ltd.,2008-02-25,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IRB Infrastructure Developers Ltd.,2008-02-25,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,GSS America Infotech Ltd.,2008-03-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Rural Electrification Corp.Ltd.,2008-03-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,V-Guard Industries Ltd.,2008-03-13,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gammon Infrastructure Projects Ltd.,2008-04-03,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sita Shree Food Products Ltd.,2008-04-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Titagarh Wagons Ltd.,2008-04-21,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Kiri Dyes & Chemicals Ltd.,2008-04-22,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Aishwarya Telecom Ltd.,2008-05-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gokul Refoils & Solvent Ltd.,2008-06-04,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Niraj Cement Structurals Ltd.,2008-06-19,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sejal Architectural Glass Ltd.,2008-07-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Archidply Industries Ltd.,2008-07-04,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,First Winner Industries Ltd.,2008-07-08,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Lotus Eye Care Hospital Ltd.,2008-07-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,KSK Energy Ventures Ltd.,2008-07-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Birla Cotsyn (India) Ltd.,2008-07-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Vishal Information Technologies Ltd.,2008-08-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Nu Tek India Ltd.,2008-08-27,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Resurgere Mines & Minerals India Ltd.,2008-09-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Austral Coke & Projects Ltd.,2008-09-04,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Edserv Softsystems Ltd.,2009-03-02,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mahindra Holidays & Resorts India Ltd.,2009-07-16,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Excel Infoways Ltd.,2009-08-03,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Raj Oil Mills Ltd.,2009-08-12,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Adani Power Ltd.,2009-08-20,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,NHPC Ltd.,2009-09-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Jindal Cotex Ltd.,2009-09-22,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Globus Spirits Ltd.,2009-09-23,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Oil India Ltd.,2009-09-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Pipavav Shipyard Ltd.,2009-10-09,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Euro Multivision Ltd.,2009-10-15,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indiabulls Power Ltd.,2009-10-30,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Astec LifeSciences Ltd.,2009-11-25,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Cox & Kings (India) Ltd.,2009-12-11,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,JSW Energy Ltd.,2010-01-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Godrej Properties Ltd.,2010-01-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,D B Corp Ltd.,2010-01-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MBL Infrastructures Ltd.,2010-01-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Infinite Computer Solutions India Ltd.,2010-02-03,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Emmbi Polyarns Ltd.,2010-02-24,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Texmo Pipes & Products Ltd.,2010-03-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Man Infraconstruction Ltd.,2010-03-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,United Bank of India,2010-03-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,DQ Entertainment (International) Ltd.,2010-03-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IL&FS Transportation Networks Ltd.,2010-03-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Pradip Overseas Ltd.,2010-04-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Persistent Systems Ltd.,2010-04-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shree Ganesh Jewellery House Ltd.,2010-04-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ramky Infrastructure Ltd.,2010-10-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Electrosteel Steels Ltd.,2010-10-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tecpro Systems Ltd.,2010-10-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Cantabil Retail India Ltd.,2010-10-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,VA Tech Wabag Ltd.,2010-10-13,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bedmutha Industries Ltd.,2010-10-14,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sea TV Network Ltd.,2010-10-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gyscoal Alloys Ltd.,2010-10-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prestige Estates Projects Ltd.,2010-10-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Coal India Ltd.,2010-11-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gravita India Ltd.,2010-11-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,RPP Infra Projects Ltd.,2010-12-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MOIL Ltd.,2010-12-15,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Claris Lifesciences Ltd.,2010-12-20,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ravikumar Distilleries Ltd.,2010-12-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Punjab & Sind Bank,2010-12-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,C.Mahendra Exports Ltd.,2011-01-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Midvalley Entertainment Ltd.,2011-01-27,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Omkar Speciality Chemicals Ltd.,2011-02-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Acropetal Technologies Ltd.,2011-03-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sudar Garments Ltd.,2011-03-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Lovable Lingerie Ltd.,2011-03-24,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,PTC India Financial Services Ltd.,2011-03-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shilpi Cable Technologies Ltd.,2011-04-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Muthoot Finance Ltd.,2011-05-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Paramount Printpackaging Ltd.,2011-05-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Future Ventures India Ltd.,2011-05-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Innoventive Industries Ltd.,2011-05-13,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sanghvi Forging & Engineering Ltd.,2011-05-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Aanjaneya Lifecare Ltd.,2011-05-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,VMS Industries Ltd.,2011-06-14,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Timbor Home Ltd.,2011-06-22,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Rushil Decor Ltd.,2011-07-07,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Birla Pacific Medspa Ltd.,2011-07-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Readymade Steel India Ltd.,2011-07-13,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bharatiya Global Infomedia Ltd.,2011-07-28,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Inventure Growth & Securities Ltd.,2011-08-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,L&T Finance Holdings Ltd.,2011-08-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tree House Education & Accessories Ltd.,2011-08-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Brooks Laboratories Ltd.,2011-09-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,TD Power Systems Ltd.,2011-09-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,SRS Ltd.,2011-09-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Vaswani Industries Ltd.,2011-09-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,PG Electroplast Ltd.,2011-09-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prakash Constrowell Ltd.,2011-10-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,RDB Rasayans Ltd.,2011-10-07,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Onelife Capital Advisors Ltd.,2011-10-17,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Taksheel Solutions Ltd.,2011-10-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Flexituff International Ltd.,2011-10-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,M & B Switchgears Ltd.,2011-10-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indo Thai Securities Ltd.,2011-11-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Multi Commodity Exchange of India Ltd.,2012-03-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Olympic Cards Ltd.,2012-03-28,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,National Buildings Construction Corp.Ltd.,2012-04-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MT Educare Ltd.,2012-04-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tribhovandas Bhimji Zaveri Ltd.,2012-05-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,VKS Projects Ltd.,2012-07-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tara Jewels Ltd.,2012-12-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Credit Analysis & Research Ltd.,2012-12-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,PC Jeweller Ltd.,2012-12-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bharti Infratel Ltd.,2012-12-28,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,V-Mart Retail Ltd.,2013-02-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Repco Home Finance Ltd.,2013-04-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Just Dial Ltd.,2013-06-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Snowman Logistics Ltd.,2014-09-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sharda Cropchem Ltd.,2014-09-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shemaroo Entertainment Ltd.,2014-10-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Monte Carlo Fashions Ltd.,2014-12-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ortel Communications Ltd.,2015-03-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Adlabs Entertainment Ltd.,2015-04-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Inox Wind Ltd.,2015-04-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,VRL Logistics Ltd.,2015-04-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MEP Infrastructure Developers Ltd.,2015-05-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,UFO Moviez India Ltd.,2015-05-14,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,PNC Infratech Ltd.,2015-05-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Syngene International Ltd.,2015-08-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Power Mech Projects Ltd.,2015-08-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Navkar Corp.Ltd.,2015-09-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shree Pushkar Chemicals & Fertilisers Ltd.,2015-09-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sadbhav Infrastructure Project Ltd.,2015-09-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prabhat Dairy Ltd.,2015-09-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Coffee Day Enterprises Ltd.,2015-11-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,InterGlobe Aviation Ltd.,2015-11-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,S H Kelkar & Co.Ltd.,2015-11-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Dr.Lal PathLabs Ltd.,2015-12-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Alkem Laboratories Ltd.,2015-12-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Narayana Hrudayalaya Ltd.,2016-01-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Precision Camshafts Ltd.,2016-02-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,TeamLease Services Ltd.,2016-02-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Quick Heal Technologies Ltd.,2016-02-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Healthcare Global Enterprises Ltd.,2016-03-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bharat Wire Ropes Ltd.,2016-04-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Infibeam Incorporation Ltd.,2016-04-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Equitas Holdings Ltd.,2016-04-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Thyrocare Technologies Ltd.,2016-05-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ujjivan Financial Services Ltd.,2016-05-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Parag Milk Foods Ltd.,2016-05-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mahanagar Gas Ltd.,2016-07-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Quess Corp Ltd.,2016-07-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Larsen & Toubro Infotech Ltd.,2016-07-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Advanced Enzyme Technologies Ltd.,2016-08-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Dilip Buildcon Ltd.,2016-08-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,S.P.Apparels Ltd.,2016-08-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,RBL Bank Ltd.,2016-08-31,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,L&T Technology Services Ltd.,2016-09-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,GNA Axles Ltd.,2016-09-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,ICICI Prudential Life Insurance Co.Ltd.,2016-09-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,HPL Electric & Power Ltd.,2016-10-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Endurance Technologies Ltd.,2016-10-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,PNB Housing Finance Ltd.,2016-11-07,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Varun Beverages Ltd.,2016-11-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sheela Foam Ltd.,2016-12-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Laurus Labs Ltd.,2016-12-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,BSE Ltd.,2017-02-03,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Music Broadcast Ltd.,2017-03-17,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Avenue Supermarts Ltd.,2017-03-21,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,CL Educate Ltd.,2017-03-31,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shankara Building Products Ltd.,2017-04-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,S.Chand & Co.Ltd.,2017-05-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Housing & Urban Development Corp.Ltd.,2017-05-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Tejas Networks Ltd.,2017-06-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Eris Lifesciences Ltd.,2017-06-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,GTPL Hathway Ltd.,2017-07-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,AU Small Finance Bank Ltd.,2017-07-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Cochin Shipyard Ltd.,2017-08-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Apex Frozen Foods Ltd.,2017-09-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bharat Road Network Ltd.,2017-09-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Dixon Technologies (India) Ltd.,2017-09-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Matrimony.com Ltd.,2017-09-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Capacit'e Infraprojects Ltd.,2017-09-25,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,ICICI Lombard General Insurance Co.Ltd.,2017-09-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,SBI Life Insurance Co.Ltd.,2017-10-03,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prataap Snacks Ltd.,2017-10-05,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Godrej Agrovet Ltd.,2017-10-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MAS Financial Services Ltd.,2017-10-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indian Energy Exchange Ltd.,2017-10-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,General Insurance Corp.of India,2017-10-25,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mahindra Logistics Ltd.,2017-11-10,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,"New India Assurance Co.Ltd.,The",2017-11-13,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Khadim India Ltd.,2017-11-14,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,HDFC Standard Life Insurance Co.Ltd.,2017-11-17,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Shalby Ltd.,2017-12-15,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Future Supply Chain Solutions Ltd.,2017-12-18,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Astron Paper & Board Mill Ltd.,2017-12-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Newgen Software Technologies Ltd.,2018-01-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Amber Enterprises India Ltd.,2018-01-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Galaxy Surfactants Ltd.,2018-02-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Aster DM Healthcare Ltd.,2018-02-26,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,H.G.Infra Engineering Ltd.,2018-03-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bharat Dynamics Ltd.,2018-03-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Bandhan Bank Ltd.,2018-03-27,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Hindustan Aeronautics Ltd.,2018-03-28,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sandhar Technologies Ltd.,2018-04-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Karda Constructions Ltd.,2018-04-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,ICICI Securities Ltd.,2018-04-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mishra Dhatu Nigam Ltd.,2018-04-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Lemon Tree Hotels Ltd.,2018-04-09,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IndoStar Capital Finance Ltd.,2018-05-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,RITES Ltd.,2018-07-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Fine Organic Industries Ltd.,2018-07-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Varroc Engineering Ltd.,2018-07-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,TCNS Clothing Co.Ltd.,2018-07-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,HDFC Asset Management Co.Ltd.,2018-08-06,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,CreditAccess Grameen Ltd.,2018-08-23,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IRCON International Ltd.,2018-09-28,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Aavas Financiers Ltd.,2018-10-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Garden Reach Shipbuilders & Engineers Ltd.,2018-10-10,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,MSTC Ltd.,2019-03-29,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Rail Vikas Nigam Ltd.,2019-04-11,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Metropolis Healthcare Ltd.,2019-04-15,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Polycab India Ltd.,2019-04-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Neogen Chemicals Ltd.,2019-05-08,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Barak Valley Cements Ltd.,2019-07-01,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,IndiaMART InterMESH Ltd.,2019-07-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Spandana Sphoorty Financial Ltd.,2019-08-19,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Sterling & Wilson Solar Ltd.,2019-08-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indian Railway Catering & Tourism Corp.Ltd.,2019-10-14,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Vishwaraj Sugar Industries Ltd.,2019-10-15,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Precision Pipes & Profiles Co.Ltd.,2019-12-02,True,nii_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,CSB Bank Ltd.,2019-12-04,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Ujjivan Small Finance Bank Ltd.,2019-12-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Prince Pipes & Fittings Ltd.,2019-12-30,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,SBI Cards & Payment Services Ltd.,2020-03-16,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Happiest Minds Technologies Ltd.,2020-09-17,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Route Mobile Ltd.,2020-09-21,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Chemcon Speciality Chemicals Ltd.,2020-10-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Computer Age Management Services Ltd.,2020-10-01,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Angel Broking Ltd.,2020-10-05,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mazagon Dock Shipbuilders Ltd.,2020-10-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,UTI Asset Management Co.Ltd.,2020-10-12,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Likhitha Infrastructure Ltd.,2020-10-15,True,qib_x|nii_x|retail_x|total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Equitas Small Finance Bank Ltd.,2020-11-02,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Gland Pharma Ltd.,2020-11-20,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Mrs.Bectors Food Specialities Ltd.,2020-12-24,True,total_subscription_x|subscription_close_date|subscription_as_of_ist|isin,,False,False,False
+train,Indian Railway Finance Corp.Ltd.,2021-01-29,True,,2021-01-20,True,False,False
+train,Indigo Paints Ltd.,2021-02-02,True,,2021-01-22,False,False,False
+train,Home First Finance Co.India Ltd.,2021-02-03,True,,2021-01-25,True,False,False
+train,Stove Kraft Ltd.,2021-02-05,True,,2021-01-28,True,False,False
+train,Nureca Ltd.,2021-02-25,True,,2021-02-17,False,False,False
+train,RailTel Corp.of India Ltd.,2021-02-26,True,,2021-02-18,True,False,False
+train,Heranba Industries Ltd.,2021-03-05,True,,2021-02-25,True,False,False
+train,MTAR Technologies Ltd.,2021-03-15,True,,2021-03-05,True,False,False
+train,Easy Trip Planners Ltd.,2021-03-19,True,,2021-03-10,True,False,False
+train,Anupam Rasayan India Ltd.,2021-03-24,True,,2021-03-16,True,False,False
+train,Craftsman Automation Ltd.,2021-03-25,True,,2021-03-17,True,False,False
+train,Laxmi Organic Industries Ltd.,2021-03-25,True,,2021-03-17,True,False,False
+train,Kalyan Jewellers India Ltd.,2021-03-26,True,,2021-03-18,True,False,False
+train,Suryoday Small Finance Bank Ltd.,2021-03-26,True,,2021-03-19,True,True,False
+train,Nazara Technologies Ltd.,2021-03-30,True,,2021-03-19,True,True,False
+train,Barbeque-Nation Hospitality Ltd.,2021-04-07,True,,2021-03-26,True,True,False
+train,Macrotech Developers Ltd.,2021-04-19,True,,2021-04-09,True,True,False
+train,Shyam Metalics & Energy Ltd.,2021-06-24,True,,2021-06-16,True,False,False
+train,Sona BLW Precision Forgings Ltd.,2021-06-24,True,,2021-06-16,True,False,False
+train,Dodla Dairy Ltd.,2021-06-28,True,,2021-06-18,True,False,False
+train,Krishna Institute of Medical Sciences Ltd.,2021-06-28,True,,2021-06-18,True,False,False
+train,India Pesticides Ltd.,2021-07-05,True,,2021-06-25,True,False,False
+train,Clean Science & Technology Ltd.,2021-07-19,True,,2021-07-09,True,False,False
+train,G R Infraprojects Ltd.,2021-07-19,True,,2021-07-09,True,False,False
+train,Zomato Ltd.,2021-07-23,True,,2021-07-16,True,False,False
+train,Tatva Chintan Pharma Chem Ltd.,2021-07-29,True,,2021-07-20,True,False,False
+train,Glenmark Life Sciences Ltd.,2021-08-06,True,,2021-07-29,True,False,False
+train,Rolex Rings Ltd.,2021-08-09,True,,2021-07-30,True,False,False
+train,Devyani International Ltd.,2021-08-16,True,,2021-08-06,True,True,False
+train,Exxaro Tiles Ltd.,2021-08-16,True,,2021-08-06,True,True,False
+train,Krsnaa Diagnostics Ltd.,2021-08-16,True,,2021-08-06,True,True,False
+train,Windlas Biotech Ltd.,2021-08-16,True,,2021-08-06,True,True,False
+train,CarTrade Tech Ltd.,2021-08-20,True,,2021-08-11,True,True,False
+train,Nuvoco Vistas Corp.Ltd.,2021-08-23,True,,2021-08-11,True,True,False
+train,Aptus Value Housing Finance India Ltd.,2021-08-24,True,,2021-08-12,True,True,False
+train,Chemplast Sanmar Ltd.,2021-08-24,True,,2021-08-12,True,True,False
+train,Ami Organics Ltd.,2021-09-14,True,,2021-09-03,True,True,False
+train,Vijaya Diagnostic Centre Ltd.,2021-09-14,True,,2021-09-03,True,True,False
+train,Sansera Engineering Ltd.,2021-09-24,True,,2021-09-16,True,True,False
+train,Paras Defence & Space Technologies Ltd.,2021-10-01,True,,2021-09-23,True,True,False
+train,Aditya Birla Sun Life AMC Ltd.,2021-10-11,True,,2021-10-01,True,True,False
+train,FSN E-Commerce Ventures Ltd.,2021-11-10,True,,2021-11-01,True,True,False
+train,Fino Payments Bank Ltd.,2021-11-12,True,,2021-11-02,True,True,False
+train,PB Fintech Ltd.,2021-11-15,True,,2021-11-03,True,True,False
+train,S.J.S.Enterprises Ltd.,2021-11-15,True,,2021-11-03,True,True,False
+train,One 97 Communications Ltd.,2021-11-18,True,,2021-11-10,True,True,False
+train,Sapphire Foods India Ltd.,2021-11-18,True,,2021-11-11,True,True,False
+train,Latent View Analytics Ltd.,2021-11-23,True,,2021-11-12,True,True,False
+train,Tarsons Products Ltd.,2021-11-26,True,,2021-11-17,True,True,False
+train,Go Fashion (India) Ltd.,2021-11-30,True,,2021-11-22,True,True,False
+train,Star Health & Allied Insurance Co.Ltd.,2021-12-10,True,,2021-12-02,True,True,False
+train,Tega Industries Ltd.,2021-12-13,True,,2021-12-03,True,True,False
+train,Anand Rathi Wealth Ltd.,2021-12-14,True,,2021-12-06,True,True,False
+train,Rategain Travel Technologies Ltd.,2021-12-17,True,,2021-12-09,True,True,False
+train,Shriram Properties Ltd.,2021-12-20,True,,2021-12-10,True,True,False
+train,C.E.Info systems Ltd.,2021-12-21,True,,2021-12-13,True,True,False
+train,Metro Brands Ltd.,2021-12-22,True,,2021-12-14,True,True,False
+train,Medplus Health Services Ltd.,2021-12-23,True,,2021-12-15,True,True,False
+train,Data Patterns (India) Ltd.,2021-12-24,True,,2021-12-16,True,True,False
+train,CMS Info Systems Ltd.,2021-12-31,True,,2021-12-23,True,True,False
+train,AGS Transact Technologies Ltd.,2022-01-31,True,,2022-01-21,True,True,False
+train,Adani Wilmar Ltd.,2022-02-08,True,,2022-01-31,True,True,False
+train,Vedant Fashions Ltd.,2022-02-16,True,,2022-02-08,True,True,False
+train,Uma Exports Ltd.,2022-04-07,True,,2022-03-30,True,True,False
+train,Veranda Learning Solutions Ltd.,2022-04-11,True,,2022-03-31,True,True,False
+train,Hariom Pipe Industries Ltd.,2022-04-13,True,,2022-04-05,True,True,False
+train,Campus Activewear Ltd.,2022-05-09,True,,2022-04-28,True,True,False
+train,Rainbow Children's Medicare Ltd.,2022-05-10,True,,2022-04-29,True,True,False
+train,Life Insurance Corp.of India,2022-05-17,True,,2022-05-09,True,True,False
+train,Prudent Corporate Advisory Services Ltd.,2022-05-20,True,,2022-05-12,True,True,False
+train,Delhivery Ltd.,2022-05-24,True,,2022-05-13,True,True,False
+train,Venus Pipes & Tubes Ltd.,2022-05-24,True,,2022-05-13,True,True,False
+train,Paradeep Phosphates Ltd.,2022-05-27,True,,2022-05-19,True,True,False
+train,Ethos Ltd.,2022-05-30,True,,2022-05-20,True,True,False
+train,eMudhra Ltd.,2022-06-01,True,,2022-05-24,True,True,False
+train,Aether Industries Ltd.,2022-06-03,True,,2022-05-26,True,True,False
+train,Syrma SGS Technology Ltd.,2022-08-26,True,,2022-08-18,True,True,False
+train,Dreamfolks Services Ltd.,2022-09-06,True,,2022-08-26,True,True,False
+train,Tamilnad Mercantile Bank Ltd.,2022-09-15,True,,2022-09-07,True,True,False
+train,Harsha Engineers International Ltd.,2022-09-26,True,,2022-09-16,True,True,False
+train,Electronics Mart India Ltd.,2022-10-17,True,,2022-10-07,True,True,False
+train,Tracxn Technologies Ltd.,2022-10-20,True,,2022-10-12,True,True,False
+train,Fusion Micro Finance Ltd.,2022-11-15,True,,2022-11-04,True,True,False
+train,Bikaji Foods International Ltd.,2022-11-16,True,,2022-11-07,True,True,False
+train,Global Health Ltd.,2022-11-16,True,,2022-11-07,True,True,False
+train,Archean Chemical Industries Ltd.,2022-11-21,True,,2022-11-11,True,True,False
+train,Five-Star Business Finance Ltd.,2022-11-21,True,,2022-11-11,True,True,False
+train,Kaynes Technology India Ltd.,2022-11-22,True,,2022-11-14,True,True,False
+train,Inox Green Energy Services Ltd.,2022-11-23,True,,2022-11-15,True,True,False
+train,Keystone Realtors Ltd.,2022-11-24,True,,2022-11-16,True,True,False
+train,Dharmaj Crop Guard Ltd.,2022-12-08,True,,2022-11-30,True,True,False
+train,Uniparts India Ltd.,2022-12-12,True,,2022-12-02,True,True,False
+train,Sula Vineyards Ltd.,2022-12-22,True,,2022-12-14,True,True,False
+train,Abans Holdings Ltd.,2022-12-23,True,,2022-12-15,True,True,False
+train,Landmark Cars Ltd.,2022-12-23,True,,2022-12-15,True,True,False
+train,KFin Technologies Ltd.,2022-12-29,True,,2022-12-21,True,True,False
+train,Elin Electronics Ltd.,2022-12-30,True,,2022-12-22,True,True,False
+train,Radiant Cash Management Services Ltd.,2023-01-04,True,,2022-12-27,True,False,False
+train,Sah Polymers Ltd.,2023-01-12,True,,2023-01-04,True,False,False
+train,Divgi TorqTransfer Systems Ltd.,2023-03-14,True,,2023-03-03,True,True,False
+train,Global Surfaces Ltd.,2023-03-23,True,,2023-03-15,True,True,False
+train,Avalon Technologies Ltd.,2023-04-18,True,,2023-04-06,True,True,False
+train,Mankind Pharma Ltd.,2023-05-09,True,,2023-04-27,True,True,False
+train,IKIO Lighting Ltd.,2023-06-16,True,,2023-06-08,True,True,False
+train,HMA Agro Industries Ltd.,2023-07-04,True,,2023-06-23,True,True,False
+train,ideaForge Technology Ltd.,2023-07-07,True,,2023-06-30,True,True,False
+train,Cyient DLM Ltd.,2023-07-10,True,,2023-06-30,True,True,False
+train,Senco Gold Ltd.,2023-07-14,True,,2023-07-06,True,True,False
+train,Utkarsh Small Finance Bank Ltd.,2023-07-21,True,,2023-07-14,True,True,False
+train,Netweb Technologies India Ltd.,2023-07-27,True,,2023-07-19,True,True,False
+train,Yatharth Hospital & Trauma Care Services Ltd.,2023-08-07,True,,2023-07-28,True,True,False
+train,SBFC Finance Ltd.,2023-08-16,True,,2023-08-07,True,True,False
+train,Concord Biotech Ltd.,2023-08-18,True,,2023-08-08,True,True,False
+train,TVS Supply Chain Solutions Ltd.,2023-08-23,True,,2023-08-14,True,True,False
+train,Pyramid Technoplast Ltd.,2023-08-29,True,,2023-08-22,True,True,False
+train,Aeroflex Industries Ltd.,2023-08-31,True,,2023-08-24,True,True,False
+train,Ratnaveer Precision Engineering Ltd.,2023-09-11,True,,2023-09-06,True,True,False
+train,Rishabh Instruments Ltd.,2023-09-11,True,,2023-09-01,True,True,False
+train,Jupiter Life Line Hospitals Ltd.,2023-09-18,True,,2023-09-08,True,True,False
+train,R R Kabel Ltd.,2023-09-20,True,,2023-09-15,True,True,False
+train,EMS Ltd.,2023-09-21,True,,2023-09-12,True,True,False
+train,SAMHI Hotels Ltd.,2023-09-22,True,,2023-09-18,True,True,False
+train,Zaggle Prepaid Ocean Services Ltd.,2023-09-22,True,,2023-09-18,True,True,False
+train,Signatureglobal (India) Ltd.,2023-09-27,True,,2023-09-22,True,True,False
+train,Yatra Online Ltd.,2023-09-28,True,,2023-09-20,True,True,False
+train,JSW Infrastructure Ltd.,2023-10-03,True,,2023-09-27,True,True,False
+train,Manoj Vaibhav Gems 'N' Jewellers Ltd.,2023-10-03,True,,2023-09-26,True,True,False
+train,Updater Services Ltd.,2023-10-04,True,,2023-09-27,True,True,False
+train,Valiant Laboratories Ltd.,2023-10-06,True,,2023-10-03,True,True,False
+train,Plaza Wires Ltd.,2023-10-12,True,,2023-10-05,True,True,False
+train,IRM Energy Ltd.,2023-10-26,True,,2023-10-20,True,True,False
+train,Blue Jet Healthcare Ltd.,2023-11-01,True,,2023-10-27,True,True,False
+train,Cello World Ltd.,2023-11-06,True,,2023-11-01,True,True,False
+train,Honasa Consumer Ltd.,2023-11-07,True,,2023-11-02,True,True,False
+train,ESAF Small Finance Bank Ltd.,2023-11-10,True,,2023-11-07,True,True,False
+train,Protean eGov Technologies Ltd.,2023-11-13,True,,2023-11-08,True,True,False
+train,ASK Automotive Ltd.,2023-11-15,True,,2023-11-09,True,True,False
+train,Indian Renewable Energy Development Agency Ltd.,2023-11-29,True,,2023-11-23,True,True,False
+train,Gandhar Oil Refinery (India) Ltd.,2023-11-30,True,,2023-11-24,True,True,False
+train,Tata Technologies Ltd.,2023-11-30,True,,2023-11-24,True,True,False
+train,Flair Writing Industries Ltd.,2023-12-01,True,,2023-11-24,True,True,False
+train,DOMS Industries Ltd.,2023-12-20,True,,2023-12-15,True,True,False
+train,India Shelter Finance Corp.Ltd.,2023-12-20,True,,2023-12-15,True,True,False
+train,Muthoot Microfin Ltd.,2023-12-26,True,,2023-12-20,True,True,False
+train,Suraj Estate Developers Ltd.,2023-12-26,True,,2023-12-20,True,True,False
+train,Credo Brands Marketing Ltd.,2023-12-27,True,,2023-12-21,True,True,False
+train,Happy Forgings Ltd.,2023-12-27,True,,2023-12-21,True,True,False
+train,RBZ Jewellers Ltd.,2023-12-27,True,,2023-12-21,True,True,False
+train,Azad Engineering Ltd.,2023-12-28,True,,2023-12-22,True,True,False
+train,Jyoti CNC Automation Ltd.,2024-01-16,True,,2024-01-11,True,False,False
+train,Medi Assist Healthcare Services Ltd.,2024-01-23,True,,2024-01-17,True,False,False
+train,EPACK Durable Ltd.,2024-01-30,True,,2024-01-24,True,False,False
+train,Nova AgriTech Ltd.,2024-01-31,True,,2024-01-25,True,False,False
+train,Apeejay Surrendra Park Hotels Ltd.,2024-02-12,True,,2024-02-07,True,True,False
+train,Capital Small Finance Bank Ltd.,2024-02-14,True,,2024-02-09,True,True,False
+train,Jana Small Finance Bank Ltd.,2024-02-14,True,,2024-02-09,True,True,False
+train,Rashi Peripherals Ltd.,2024-02-14,True,,2024-02-09,True,True,False
+train,Vibhor Steel Tubes Ltd.,2024-02-20,True,,2024-02-15,True,True,False
+train,Juniper Hotels Ltd.,2024-02-28,True,,2024-02-23,True,False,False
+train,GPT Healthcare Ltd.,2024-02-29,True,,2024-02-26,True,False,False
+train,Platinum Industries Ltd.,2024-03-05,True,,2024-02-29,True,False,False
+train,Mukka Proteins Ltd.,2024-03-07,True,,2024-03-04,True,False,False
+train,R K SWAMY Ltd.,2024-03-12,True,,2024-03-06,True,False,False
+train,J.G.Chemicals Ltd.,2024-03-13,True,,2024-03-07,True,False,False
+train,Gopal Snacks Ltd.,2024-03-14,True,,2024-03-11,True,False,False
+train,Popular Vehicles & Services Ltd.,2024-03-19,True,,2024-03-14,True,False,False
+train,Krystal Integrated Services Ltd.,2024-03-21,True,,2024-03-18,True,False,False
+train,SRM Contractors Ltd.,2024-04-03,True,,2024-03-28,True,True,False
+train,Bharti Hexacom Ltd.,2024-04-12,True,,2024-04-05,True,True,False
+train,JNK India Ltd.,2024-04-30,True,,2024-04-25,True,True,False
+train,Indegene Ltd.,2024-05-13,True,,2024-05-08,True,True,False
+train,Aadhar Housing Finance Ltd.,2024-05-15,True,,2024-05-10,True,True,False
+train,TBO Tek Ltd.,2024-05-15,True,,2024-05-10,True,True,False
+train,Go Digit General Insurance Ltd.,2024-05-23,True,,2024-05-17,True,True,False
+train,Awfis Space Solutions Ltd.,2024-05-30,True,,2024-05-27,True,True,False
+train,Le Travenues Technology Ltd.,2024-06-18,True,,2024-06-12,True,True,False
+train,Akme Fintrade (India) Ltd.,2024-06-26,True,,2024-06-21,True,True,False
+train,DEE Development Engineers Ltd.,2024-06-26,True,,2024-06-21,True,True,False
+train,Stanley Lifestyles Ltd.,2024-06-28,True,,2024-06-25,True,True,False
+train,Allied Blenders & Distillers Ltd.,2024-07-02,True,,2024-06-27,True,True,False
+train,Vraj Iron & Steel Ltd.,2024-07-03,True,,2024-06-28,True,True,False
+train,Bansal Wire Industries Ltd.,2024-07-10,True,,2024-07-05,True,True,False
+train,Emcure Pharmaceuticals Ltd.,2024-07-10,True,,2024-07-05,True,True,False
+train,Sanstar Ltd.,2024-07-26,True,,2024-07-23,True,True,False
+train,Akums Drugs & Pharmaceuticals Ltd.,2024-08-06,True,,2024-08-01,True,True,False
+train,Ceigall India Ltd.,2024-08-08,True,,2024-08-05,True,True,False
+train,Ola Electric Mobility Ltd.,2024-08-09,True,,2024-08-06,True,True,False
+train,Brainbees Solutions Ltd.,2024-08-13,True,,2024-08-08,True,True,False
+train,Unicommerce eSolutions Ltd.,2024-08-13,True,,2024-08-08,True,True,False
+train,Saraswati Saree Depot Ltd.,2024-08-20,True,,2024-08-14,True,True,False
+train,Orient Technologies Ltd.,2024-08-28,True,,2024-08-23,True,True,False
+train,Premier Energies Ltd.,2024-09-03,True,,2024-08-29,True,True,False
+train,ECOS (India) Mobility & Hospitality Ltd.,2024-09-04,True,,2024-08-30,True,True,False
+train,Baazar Style Retail Ltd.,2024-09-06,True,,2024-09-03,True,True,False
+train,Gala Precision Engineering Ltd.,2024-09-09,True,,2024-09-04,True,True,False
+train,Shree Tirupati Balajee Agro Trading Co.Ltd.,2024-09-12,True,,2024-09-09,True,True,False
+train,Bajaj Housing Finance Ltd.,2024-09-16,True,,2024-09-11,True,True,False
+train,Kross Ltd.,2024-09-16,True,,2024-09-11,True,True,False
+train,Tolins Tyres Ltd.,2024-09-16,True,,2024-09-11,True,True,False
+train,P N Gadgil Jewellers Ltd.,2024-09-17,True,,2024-09-12,True,True,False
+train,Arkade Developers Ltd.,2024-09-24,True,,2024-09-19,True,True,False
+train,Northern Arc Capital Ltd.,2024-09-24,True,,2024-09-19,True,True,False
+train,Western Carriers (India) Ltd.,2024-09-24,True,,2024-09-19,True,True,False
+train,Manba Finance Ltd.,2024-09-30,True,,2024-09-25,True,True,False
+train,KRN Heat Exchanger & Refrigeration Ltd.,2024-10-03,True,,2024-09-27,True,True,False
+train,Diffusion Engineers Ltd.,2024-10-04,True,,2024-09-30,True,True,False
+train,Garuda Construction & Engineering Ltd.,2024-10-15,True,,2024-10-10,True,True,False
+train,Deepak Builders & Engineers India Ltd.,2024-10-28,True,,2024-10-23,True,True,False
+train,Godavari Biorefineries Ltd.,2024-10-30,True,,2024-10-25,True,True,False
+train,Sagility India Ltd.,2024-11-12,True,,2024-11-07,True,True,False
+train,ACME Solar Holdings Ltd.,2024-11-13,True,,2024-11-08,True,True,False
+train,Swiggy Ltd.,2024-11-13,True,,2024-11-08,True,True,False
+train,Niva Bupa Health Insurance Co.Ltd.,2024-11-14,True,,2024-11-11,True,True,False
+train,Zinka Logistics Solutions Ltd.,2024-11-22,True,,2024-11-18,True,True,False
+train,NTPC Green Energy Ltd.,2024-11-27,True,,2024-11-22,True,True,False
+train,Enviro Infra Engineers Ltd.,2024-11-29,True,,2024-11-26,True,True,False
+train,Suraksha Diagnostic Ltd.,2024-12-06,True,,2024-12-03,True,True,False
+train,One Mobikwik Systems Ltd.,2024-12-18,True,,2024-12-13,True,True,False
+train,Sai Life Sciences Ltd.,2024-12-18,True,,2024-12-13,True,True,False
+train,Vishal Mega Mart Ltd.,2024-12-18,True,,2024-12-13,True,True,False
+train,Inventurus Knowledge Solutions Ltd.,2024-12-19,True,,2024-12-16,True,True,False
+train,International Gemmological Institute (India) Ltd.,2024-12-20,True,,2024-12-17,True,True,False
+train,Concord Enviro Systems Ltd.,2024-12-27,True,,2024-12-23,True,True,False
+train,DAM Capital Advisors Ltd.,2024-12-27,True,,2024-12-23,True,True,False
+train,Mamata Machinery Ltd.,2024-12-27,True,,2024-12-23,True,True,False
+train,Sanathan Textiles Ltd.,2024-12-27,True,,2024-12-23,True,True,False
+train,Transrail Lighting Ltd.,2024-12-27,True,,2024-12-23,True,True,False
+train,Carraro India Ltd.,2024-12-30,True,,2024-12-24,True,True,False
+train,Senores Pharmaceuticals Ltd.,2024-12-30,True,,2024-12-24,True,True,False
+train,Ventive Hospitality Ltd.,2024-12-30,True,,2024-12-24,True,True,False
+train,Unimech Aerospace & Manufacturing Ltd.,2024-12-31,True,,2024-12-26,True,True,False
+train,Indo Farm Equipment Ltd.,2025-01-07,True,,2025-01-02,True,False,False
+train,Standard Glass Lining Technology Ltd.,2025-01-13,True,,2025-01-08,True,False,False
+train,Quadrant Future Tek Ltd.,2025-01-14,True,,2025-01-09,True,False,False
+train,Laxmi Dental Ltd.,2025-01-20,True,,2025-01-15,True,False,False
+train,Stallion India Fluorochemicals Ltd.,2025-01-23,True,,2025-01-20,True,False,False
+train,Denta Water & Infra Solutions Ltd.,2025-01-29,True,,2025-01-24,True,False,False
+train,Dr.Agarwal's Health Care Ltd.,2025-02-04,True,,2025-01-31,True,True,False
+train,Ajax Engineering Ltd.,2025-02-17,True,,2025-02-12,True,False,False
+train,Hexaware Technologies Ltd.,2025-02-19,True,,2025-02-14,True,False,False
+train,Quality Power Electrical Equipments Ltd.,2025-02-24,True,,2025-02-18,True,False,False
+train,Ather Energy Ltd.,2025-05-06,True,,2025-04-30,True,True,False
+train,Borana Weaves Ltd.,2025-05-27,True,,2025-05-22,True,True,False
+train,Belrise Industries Ltd.,2025-05-28,True,,2025-05-23,True,True,False
+train,Aegis Vopak Terminals Ltd.,2025-06-02,True,,2025-05-28,True,True,False
+train,Schloss Bangalore Ltd.,2025-06-02,True,,2025-05-28,True,True,False
+train,Prostarm Info Systems Ltd.,2025-06-03,True,,2025-05-29,True,True,False
+train,Scoda Tubes Ltd.,2025-06-04,True,,2025-05-30,True,True,False
+train,Oswal Pumps Ltd.,2025-06-20,True,,2025-06-17,True,True,False
+train,Arisinfra Solutions Ltd.,2025-06-25,True,,2025-06-20,True,True,False
+train,Ellenbarrie Industrial Gases Ltd.,2025-07-01,True,,2025-06-26,True,True,False
+train,Globe Civil Projects Ltd.,2025-07-01,True,,2025-06-26,True,True,False
+train,Kalpataru Ltd.,2025-07-01,True,,2025-06-26,True,True,False
+train,HDB Financial Services Ltd.,2025-07-02,True,,2025-06-27,True,True,False
+train,Sambhv Steel Tubes Ltd.,2025-07-02,True,,2025-06-27,True,True,False
+train,Indogulf Cropsciences Ltd.,2025-07-03,True,,2025-06-30,True,True,False
+train,Crizac Ltd.,2025-07-09,True,,2025-07-04,True,True,False
+train,Travel Food Services Ltd.,2025-07-14,True,,2025-07-09,True,True,False
+train,Smartworks Coworking Spaces Ltd.,2025-07-17,True,,2025-07-14,True,True,False
+train,Anthem Biosciences Ltd.,2025-07-21,True,,2025-07-16,True,True,False
+train,GNG Electronics Ltd.,2025-07-30,True,,2025-07-25,True,True,False
+train,Indiqube Spaces Ltd.,2025-07-30,True,,2025-07-25,True,True,False
+train,Brigade Hotel Ventures Ltd.,2025-07-31,True,,2025-07-28,True,True,False
+train,Shanti Gold International Ltd.,2025-08-01,True,,2025-07-29,True,True,False
+train,Aditya Infotech Ltd.,2025-08-05,True,,2025-07-31,True,True,False
+train,Laxmi India Finance Ltd.,2025-08-05,True,,2025-07-31,True,True,False
+train,M&B Engineering Ltd.,2025-08-06,True,,2025-08-01,True,True,False
+train,National Securities Depository Ltd.,2025-08-06,True,,2025-08-01,True,True,False
+train,Sri Lotus Developers & Realty Ltd.,2025-08-06,True,,2025-08-01,True,True,False
+train,Highway Infrastructure Ltd.,2025-08-12,True,,2025-08-07,True,True,False
+train,All Time Plastics Ltd.,2025-08-14,True,,2025-08-11,True,True,False
+train,JSW Cement Ltd.,2025-08-14,True,,2025-08-11,True,True,False
+train,BlueStone Jewellery & Lifestyle Ltd.,2025-08-19,True,,2025-08-13,True,True,False
+train,Regaal Resources Ltd.,2025-08-20,True,,2025-08-14,True,True,False
+train,Gem Aromatics Ltd.,2025-08-26,True,,2025-08-21,True,True,False
+train,Patel Retail Ltd.,2025-08-26,True,,2025-08-21,True,True,False
+train,Shreeji Shipping Global Ltd.,2025-08-26,True,,2025-08-21,True,True,False
+train,Vikram Solar Ltd.,2025-08-26,True,,2025-08-21,True,True,False
+train,Mangal Electrical Industries Ltd.,2025-08-28,True,,2025-08-22,True,True,False
+train,Anlon Healthcare Ltd.,2025-09-03,True,,2025-08-29,True,True,False
+train,Vikran Engineering Ltd.,2025-09-03,True,,2025-08-29,True,True,False
+train,Amanta Healthcare Ltd.,2025-09-09,True,,2025-09-03,True,True,False
+train,Dev Accelerator Ltd.,2025-09-17,True,,2025-09-12,True,True,False
+train,Shringar House of Mangalsutra Ltd.,2025-09-17,True,,2025-09-12,True,True,False
+train,Urban Co.Ltd.,2025-09-17,True,,2025-09-12,True,True,False
+train,Euro Pratik Sales Ltd.,2025-09-23,True,,2025-09-18,True,True,False
+train,VMS TMT Ltd.,2025-09-24,True,,2025-09-19,True,True,False
+train,Ivalue Infosolutions Ltd.,2025-09-25,True,,2025-09-22,True,True,False
+train,GK Energy Ltd.,2025-09-26,True,,2025-09-23,True,True,False
+train,Saatvik Green Energy Ltd.,2025-09-26,True,,2025-09-23,True,True,False
+train,Atlanta Electricals Ltd.,2025-09-29,True,,2025-09-24,True,True,False
+train,Ganesh Consumer Products Ltd.,2025-09-29,True,,2025-09-24,True,True,False
+train,Anand Rathi Share & Stock Brokers Ltd.,2025-09-30,True,,2025-09-25,True,True,False
+train,Jaro Institute of Technology Management & Research Ltd.,2025-09-30,True,,2025-09-25,True,True,False
+train,Seshaasai Technologies Ltd.,2025-09-30,True,,2025-09-25,True,True,False
+train,Solarworld Energy Solutions Ltd.,2025-09-30,True,,2025-09-25,True,True,False
+train,BMW Ventures Ltd.,2025-10-01,True,,2025-09-26,True,True,False
+train,Epack Prefab Technologies Ltd.,2025-10-01,True,,2025-09-26,True,True,False
+train,Jain Resource Recycling Ltd.,2025-10-01,True,,2025-09-26,True,True,False
+train,Jinkushal Industries Ltd.,2025-10-03,True,,2025-09-29,True,True,False
+train,Trualt Bioenergy Ltd.,2025-10-03,True,,2025-09-29,True,True,False
+train,Pace Digitek Ltd.,2025-10-06,True,,2025-09-30,True,True,False
+train,Fabtech Technologies Ltd.,2025-10-07,True,,2025-10-01,True,True,False
+train,Glottis Ltd.,2025-10-07,True,,2025-10-01,True,True,False
+train,Advance Agrolife Ltd.,2025-10-08,True,,2025-10-03,True,True,False
+train,Om Freight Forwarders Ltd.,2025-10-08,True,,2025-10-03,True,True,False
+train,WeWork India Management Ltd.,2025-10-10,True,,2025-10-07,True,True,False
+train,Tata Capital Ltd.,2025-10-13,True,,2025-10-08,True,True,False
+train,LG Electronics India Ltd.,2025-10-14,True,,2025-10-09,True,True,False
+train,Canara Robeco Asset Management Co.Ltd.,2025-10-16,True,,2025-10-13,True,True,False
+train,Rubicon Research Ltd.,2025-10-16,True,,2025-10-13,True,True,False
+train,Canara HSBC Life Insurance Co.Ltd.,2025-10-17,True,,2025-10-14,True,True,False
+train,Midwest Ltd.,2025-10-24,True,,2025-10-17,True,True,False
+train,Orkla India Ltd.,2025-11-06,True,,2025-10-31,True,True,False
+train,Studds Accessories Ltd.,2025-11-07,True,,2025-11-03,True,True,False
+train,Lenskart Solutions Ltd.,2025-11-10,True,,2025-11-04,True,True,False
+train,Billionbrains Garage Ventures Ltd.,2025-11-12,True,,2025-11-07,True,True,False
+train,Pine Labs Ltd.,2025-11-14,True,,2025-11-11,True,True,False
+train,Emmvee Photovoltaic Power Ltd.,2025-11-18,True,,2025-11-13,True,True,False
+train,PhysicsWallah Ltd.,2025-11-18,True,,2025-11-13,True,True,False
+train,Tenneco Clean Air India Ltd.,2025-11-19,True,,2025-11-14,True,True,False
+train,Fujiyama Power Systems Ltd.,2025-11-20,True,,2025-11-17,True,True,False
+train,Capillary Technologies India Ltd.,2025-11-21,True,,2025-11-18,True,True,False
+train,Excelsoft Technologies Ltd.,2025-11-26,True,,2025-11-21,True,True,False
+train,Sudeep Pharma Ltd.,2025-11-28,True,,2025-11-25,True,True,False
+train,Aequs Ltd.,2025-12-10,True,,2025-12-05,True,True,False
+train,Meesho Ltd.,2025-12-10,True,,2025-12-05,True,True,False
+train,Vidya Wires Ltd.,2025-12-10,True,,2025-12-05,True,True,False
+train,Corona Remedies Ltd.,2025-12-15,True,,2025-12-10,True,True,False
+train,Wakefit Innovations Ltd.,2025-12-15,True,,2025-12-10,True,True,False
+train,Nephrocare Health Services Ltd.,2025-12-17,True,,2025-12-12,True,True,False
+train,Park Medi World Ltd.,2025-12-17,True,,2025-12-12,True,True,False
+train,ICICI Prudential Asset Management Co.Ltd.,2025-12-19,True,,2025-12-16,True,True,False
+train,KSH International Ltd.,2025-12-23,True,,2025-12-18,True,True,False
+train,Gujarat Kidney & Super Speciality Ltd.,2025-12-30,True,,2025-12-24,True,True,False
+train,Bharat Coking Coal Ltd.,2026-01-19,True,,2026-01-13,True,False,False
+train,Amagi Media Labs Ltd.,2026-01-21,True,,2026-01-16,True,False,False
+train,Shadowfax Technologies Ltd.,2026-01-28,True,,2026-01-22,True,False,False
+train,Aye Finance Ltd.,2026-02-16,True,,2026-02-11,True,False,False
+train,Fractal Analytics Ltd.,2026-02-16,True,,2026-02-11,True,False,False
+train,Clean Max Enviro Energy Solutions Ltd.,2026-03-02,True,,2026-02-25,True,True,False
+train,Shree Ram Twistex Ltd.,2026-03-02,True,,2026-02-25,True,True,False
+train,PNGS Reva Diamond Jewellery Ltd.,2026-03-04,True,,2026-02-26,True,True,False
+train,Omnitech Engineering Ltd.,2026-03-05,True,,2026-02-27,True,True,False
+train,SEDEMAC Mechatronics Ltd.,2026-03-11,True,,2026-03-06,True,True,False
+train,Rajputana Stainless Ltd.,2026-03-19,True,,2026-03-11,True,True,False
+train,Innovision Ltd.,2026-03-23,True,,2026-03-17,True,True,False
+train,GSP Crop Science Ltd.,2026-03-24,True,,2026-03-18,True,True,False
+train,Central Mine Planning & Design Institute Ltd.,2026-03-30,True,,2026-03-24,True,True,False
+train,Powerica Ltd.,2026-04-02,True,,2026-03-27,True,True,True
+validation,Sai Parenteral's Ltd.,2026-04-02,True,,2026-03-27,True,True,True
+validation,Om Power Transmission Ltd.,2026-04-17,True,,2026-04-13,True,True,False
+validation,OnEMI Technology Solutions Ltd.,2026-05-08,True,,2026-05-05,True,True,False
+validation,CMR Green Technologies Ltd.,2026-06-10,True,,2026-06-05,True,True,False
+validation,Hexagon Nutrition Ltd.,2026-06-12,True,,2026-06-09,True,True,False
+validation,Turtlemint Fintech Solutions Ltd.,2026-06-29,True,,2026-06-23,True,True,False
+validation,Advit Jewels Ltd.,2026-07-01,True,,2026-06-25,True,True,False
+validation,Waterways Leisure Tourism Ltd.,2026-07-01,True,,2026-06-25,True,True,False
+validation,CSM Technologies Ltd.,2026-07-02,True,,2026-06-29,True,True,False
+validation,Aastha Spintex Ltd.,2026-07-06,True,,2026-07-01,True,True,False
+validation,Knack Packaging Ltd.,2026-07-08,True,,2026-07-03,True,True,False
+validation,Kusumgar Ltd.,2026-07-15,True,,2026-07-10,True,True,False
+validation,Laser Power & Infra Ltd.,2026-07-16,True,,2026-07-13,True,True,False
+validation,Alpine Texworld Ltd.,2026-07-21,True,,2026-07-16,True,True,False
+validation,SBI Funds Management Ltd.,2026-07-21,True,,2026-07-16,True,True,False
+validation,Caliber Mining & Logistics Ltd.,2026-07-24,True,,2026-07-21,True,True,False
+validation,Indo-MIM Ltd.,2026-07-30,True,,2026-07-27,True,True,False
+validation,Lohia Corp Ltd.,2026-07-30,True,,2026-07-27,True,True,False
+validation,Xtranet Technologies Ltd.,2026-07-30,True,,2026-07-27,True,True,False
+validation,Manipal Health Enterprises Ltd.,2026-08-05,True,,2026-07-31,True,True,False
+validation,Juniper Green Energy Ltd.,2026-08-06,True,,2026-08-03,True,True,False
+validation,MV Electrosystems Ltd.,2026-08-06,True,,2026-08-03,True,True,False
+validation,Ardee Industries Ltd.,2026-08-12,True,,2026-08-07,True,True,False
+validation,LEAP India Ltd.,2026-08-14,True,,2026-08-11,True,True,False
+validation,Technocraft Ventures Ltd.,2026-08-14,True,,2026-08-11,True,True,False
+validation,Dhoot Transmission Ltd.,2026-08-17,True,,2026-08-12,True,True,False
+validation,Molbio Diagnostics Ltd.,2026-08-17,True,,2026-08-12,True,True,False
+validation,Milky Mist Dairy Food Ltd.,2026-08-18,True,,2026-08-13,True,True,False
+validation,Behari Lal Engineering Ltd.,2026-08-19,True,,2026-08-14,True,True,False
+validation,Shiprocket Ltd.,2026-08-19,True,,2026-08-14,True,True,False
+validation,Lalithaa Jewellery Mart Ltd.,2026-08-24,True,,2026-08-19,True,True,False
+validation,Sunshine Pictures Ltd.,2026-08-25,True,,2026-08-20,True,True,False
+validation,Gaja Alternative Asset Management Ltd.,2026-08-26,True,,2026-08-21,True,True,False
+validation,Tempsens Instruments (India) Ltd.,2026-08-28,True,,2026-08-24,True,True,False
+validation,Augmont Enterprises Ltd.,2026-08-31,True,,2026-08-25,True,True,False
+validation,Hy-Tech Engineers Ltd.,2026-09-01,True,,2026-08-27,True,True,False
+validation,Skyways Air Services Ltd.,2026-09-01,True,,2026-08-27,True,True,False
+validation,Symbiotec Pharmalab Ltd.,2026-09-01,True,,2026-08-27,True,True,False
+validation,Annu Projects Ltd.,2026-09-02,True,,2026-08-28,True,True,False
+validation,Lumino Industries Ltd.,2026-09-03,True,,2026-08-31,True,True,False
+validation,ESDS Software Solution Ltd.,2026-09-04,True,,2026-09-01,True,True,False
+validation,Priority Jewels Ltd.,2026-09-04,True,,2026-09-01,True,True,False
+validation,Purple Style Labs Ltd.,2026-09-07,True,,2026-09-02,True,True,False
+validation,Deepa Jewellers Ltd.,2026-09-08,True,,2026-09-03,True,True,False
+validation,Rays of Belief Ltd.,2026-09-08,True,,2026-09-03,True,True,False
+validation,Pranav Constructions Ltd.,2026-09-15,True,,2026-09-09,True,True,False
+validation,Glass Wall Systems (India) Ltd.,2026-09-16,True,,2026-09-10,True,True,False
+validation,Kanohar Electricals Ltd.,2026-09-16,True,,2026-09-10,True,True,False
+validation,Prasol Chemicals Ltd.,2026-09-16,True,,2026-09-10,True,True,False
+validation,Asset Reconstruction Co.(India) Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,Karamtara Engineering Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,LCC Projects Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,Manipal Payment & Identity Solutions Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,Rentomojo Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,Steamhouse India Ltd.,2026-09-17,True,,2026-09-11,True,True,True
+test,Veegaland Developers Ltd.,2026-09-18,True,,2026-09-15,True,True,False
+test,Manika Plastech Ltd.,2026-09-21,True,,2026-09-16,True,True,False
+test,Hero Motors Ltd.,2026-09-23,True,,2026-09-18,True,True,False
+test,Jindal Supreme (India) Ltd.,2026-09-23,True,,2026-09-18,True,True,False
+test,SS Retail Ltd.,2026-09-23,True,,2026-09-18,True,True,False
+test,National Stock Exchange of India Ltd.,2026-09-24,True,,2026-09-21,True,True,False
+test,Sonaselection India Ltd.,2026-09-24,True,,2026-09-21,True,True,False
+test,Varmora Granito Ltd.,2026-09-29,True,,2026-09-24,True,True,False
+test,Adroit Industries (India) Ltd.,2026-09-30,True,,2026-09-25,True,True,False
+test,ArMee Infotech Ltd.,2026-09-30,True,,2026-09-25,True,True,False
+test,Swastika Infra Ltd.,2026-09-30,True,,2026-09-25,True,True,False
+test,A-One Steels India Ltd.,2026-10-01,True,,2026-09-28,True,True,False
+test,Moneyview Ltd.,2026-10-01,True,,2026-09-28,True,True,False
+test,Acevector Ltd.,2026-10-05,True,,2026-09-29,True,True,False
+test,German Green Steel & Power Ltd.,2026-10-05,True,,2026-09-29,True,True,False
+test,Orient Cables (India) Ltd.,2026-10-05,True,,2026-09-29,True,True,False
+test,Runwal Enterprises Ltd.,2026-10-05,True,,2026-09-29,True,True,False
+test,SRIT India Ltd.,2026-10-06,True,,2026-09-30,True,True,False
+test,Shah Investor's Home Ltd.,2026-10-06,True,,2026-09-30,True,True,False
+test,Nityas Gems & Jewellery Ltd.,2026-10-08,True,,2026-10-05,True,True,False
+test,Vishal Nirmiti Ltd.,2026-10-08,True,,2026-10-05,True,True,False
+test,HD Fire Protect Ltd.,2026-10-21,True,,2026-10-15,True,True,False
+test,Fusion CX Ltd.,2026-10-22,True,,2026-10-16,True,True,False
+test,Sahajanand Medical Technologies Ltd.,2026-10-23,True,,2026-10-19,True,True,False
+test,Tonbo Imaging India Ltd.,2026-10-23,True,,2026-10-19,True,True,False
+test,Jio Platforms Ltd.,2026-10-28,True,,2026-10-23,True,True,False
+test,Paras Healthcare Ltd.,2026-10-28,True,,2026-10-23,True,True,False
+test,BLS Polymers Ltd.,2026-11-03,True,,2026-10-29,True,True,False
+test,SFC Environmental Technologies Ltd.,2026-11-03,True,,2026-10-29,True,True,False
+test,Bombay Coated & Special Steels Ltd.,2026-11-05,True,,2026-11-02,True,True,False
+test,Crystal Crop Protection Ltd.,2026-11-26,True,,2026-11-20,True,True,False
+test,Mahanadi Coalfields Ltd.,2026-11-27,True,,2026-11-23,True,True,False
+test,Foodlink F&B Holdings (India) Ltd.,2026-12-03,True,,2026-11-30,True,True,False
+test,Matangi Rubber Ltd.,2026-12-08,True,,2026-12-03,True,True,False
+test,Monomark Engineering (India) Ltd.,2026-12-09,True,,2026-12-04,True,True,False
+test,Swara Baby Products Ltd.,2026-12-09,True,,2026-12-04,True,True,False
+test,Encube Ethicals Ltd.,2026-12-10,True,,2026-12-07,True,True,False
+test,Integris Medtech Ltd.,2026-12-11,True,,2026-12-08,True,True,False
+test,TMC Transformers (India) Ltd.,2026-12-11,True,,2026-12-08,True,True,False
+test,Travelstack Tech Ltd.,2026-12-11,True,,2026-12-08,True,True,False
+test,Gujarat Victory Forgings Ltd.,2026-12-14,True,,2026-12-09,True,True,False
+test,Mehta Hitech Industries Ltd.,2026-12-15,True,,2026-12-10,True,True,False
+test,Milestone Gears Ltd.,2026-12-15,True,,2026-12-10,True,True,False
+test,InCred Holdings Ltd.,2026-12-16,True,,2026-12-11,True,True,False
+test,Veritas Finance Ltd.,2026-12-16,True,,2026-12-11,True,True,False

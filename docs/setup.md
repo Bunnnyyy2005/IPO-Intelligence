@@ -1,0 +1,70 @@
+# Setup and evaluation
+
+Start with the [README](../README.md). Run these commands from the project root with the virtual environment activated. The evaluated environment used Python 3.13 and scikit-learn 1.10.0. The requirements file is not a complete package lock. The optional Windows Node.js launcher runs the same FastAPI server via `npm.cmd --prefix frontend start`.
+
+## Restore the filings
+
+The source checkout omits roughly 6.36 GB of original filings, model binaries, runtime caches, credentials and user data. The hosted dashboard already has the full set. For a local rebuild, obtain the public documents from the filing links in each split's `index.csv`. Put the PDFs under `data/{train,validation,test}/RHPs/` using the exact filenames in the index. Respect source access terms. Some source URLs may have moved. Use the recorded hashes to detect revisions.
+
+```python
+from pathlib import Path
+import csv, hashlib
+for split in ("train", "validation", "test"):
+    directory = Path("data") / split
+    with (directory / "index.csv").open(encoding="utf-8-sig") as stream:
+        for row in csv.DictReader(stream):
+            path = directory / "RHPs" / row["file"]
+            assert path.is_file(), path
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == row["sha256"], path
+```
+
+The training loader reads `data/processed/train_enriched.csv`. Validation and test use their own `ipo_listing_details.csv`. Preserve row order and keep listing outcomes out of the input features. See [source notes](../data/processed/README.md) for optional historical reconstruction. The processed snapshots are included. The raw archive ZIPs are separate inputs and are only needed to repeat the backfill. The subscription module can refresh archive pages using `python -m backend.subscriptions --fetch`.
+
+## Rebuild locally
+
+Use a separate working copy for experiments. Training overwrites generated models and metrics. Only load trusted, locally generated model files. PyMuPDF can use local Tesseract for low-text pages if installed.
+
+```powershell
+python -m backend.ingestion
+python -m backend.model
+python -m backend.model --daily
+python -m backend.model --blend
+python -m backend.model --direction
+python -m evaluation.retrieval
+python -m evaluation.retrieval --multi
+python -m evaluation.answers --deep
+python -m evaluation.chat
+python -m pytest -q tests
+node --check frontend/app.js
+```
+
+The neural weights, daily model, blend and classifiers are written under `artifacts/models/`. The application reads generated scores from `artifacts/metrics/`. Rebuild the indexes after replacing any PDFs. Restart the server after rebuilding. The optional `python -m evaluation.benchmark` regenerates and replaces `data/gold.jsonl` using the local filing text. Preserve the checked-in bank for matched comparisons.
+
+## Hosted services and consent
+
+Use private environment variables. Never commit the values. Each of `GROQ_API_KEYS`, `GOOGLE_API_KEYS`, `OPENROUTER_API_KEYS` and `NVIDIA_API_KEYS` accepts a JSON array of strings. The provider loader checks a sibling `Project-AI/.env`, the project `.env` and the file named by `IPO_ENV`, in that order. Process variables override those file values. Use `IPO_OFFLINE=1` to disable new AI provider calls. Exchange and filing lookups can still use the network.
+
+Public filing excerpts may go to hosted providers. The upload flow requests consent for external processing. Local jobs, files, cached responses and conversation history persist on disk. A browser cookie controls job access. Clearing it does not erase server files. API keys rotate on uncached requests with per-key cooldowns. Review service quotas before running benchmarks.
+
+## DeepEval on 200 questions
+
+Run on an isolated copy of the public dataset with the scheduler disabled. Use a new run name for every model change. Hosted judging requires eligible provider credentials and can consume substantial quota.
+
+```powershell
+$env:IPO_SCHEDULER = "0"
+$env:IPO_OFFLINE = "0"
+$env:IPO_BENCHMARK = "experiment01"
+python -m evaluation.cloud generate
+python -m evaluation.cloud judge
+python -m evaluation.cloud score
+```
+
+Generation resumes by case ID. Judging resumes missing scores and checks the fingerprint of the question, answer and evidence. Repeat the judge command if there are pending metrics. Check that each native metric has `n = 200` in the run JSON. The separate page-directed arithmetic test and four-row retrieval evaluation use different inputs. The [project report](report.md) explains the comparisons.
+
+## Deployment
+
+The [Dockerfile](../Dockerfile) builds the API and frontend. It excludes the dataset and runtime artifacts. [start.sh](../deploy/start.sh) describes the production layout on Linux. It expects the image `ipo-intelligence`, a populated `~/ipo`, the daywise cache directory, generated models and two private environment files. It creates containers with fixed names. Use a clean host or a managed rollout that retains a rollback image.
+
+- `~/ipo-auth.env` provides `IPO_HOST` for Caddy. DNS must point to the host, with ports 80 and 443 available for HTTPS.
+- `~/ipo-runtime.env` supplies the provider arrays, `PUBLIC_URL` including HTTPS, Neon `DATABASE_URL`, `SMTP_USER`, `SMTP_PASSWORD` and `IPO_SCHEDULER=1` for alerts. Use one scheduler worker. Local email alerts are optional.
+- Verify `/api/health`, `/api/catalog`, `/api/ipos` and `/api/results`. Then check a new report, citation links, PDF download and browser isolation. Keep database records and runtime directories private.
