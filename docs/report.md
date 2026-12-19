@@ -205,7 +205,11 @@ The production dashboard runs on an Azure virtual machine in India South Central
 | OpenRouter | Free model routing for fallback chat |
 | NVIDIA NIM | Nemotron reranking, fallback embeddings and chat |
 
-The router uses the next eligible credential for each uncached request. It skips temporarily unavailable slots and attempts each distinct key at most once per routing call. Timeouts, rate limits or blank replies can trigger failover. A shared quota can still affect every key. Deterministic calculations and direct role lookups need no hosted generation.
+Uncached requests rotate through eligible keys, trying each once per routing call. Rate limits pause a key for the affected operation. A disabled account isolates its key across operations for at least 24 hours. A reranking outage can leave chat available.
+
+### Private MLflow monitoring
+
+MLflow records provider attempts and overall report and question outcomes. A cache hit reuses an earlier result without calling the provider. A local calculator answer can also complete without a cloud request. The dashboard tracks latency and fallback frequency without storing prompts, answers or secrets. Training experiments are outside this scope.
 
 ### A daily alert in practice
 
@@ -237,6 +241,7 @@ The repository separates source code and structured research inputs from generat
 | backend/history.py | Historical replay, saved forecasts and NSE listing matches |
 | backend/graphrag.py and financial.py | Graph retrieval, citations and deterministic arithmetic |
 | backend/providers.py and report.py | Cloud routing and generation of research notes |
+| backend/tracking.py and deploy/mlflow.sh | Queue request metadata and run the private MLflow server |
 | backend/accounts.py and alerts.py | Browser isolation, subscriber consent, scheduling and mail |
 | frontend and deploy | Dashboard assets, launch configuration and HTTPS proxy |
 | data and scripts | Split tables, filing manifests, historical backfill and source audit |
@@ -267,7 +272,8 @@ The project evolved from a historical listing predictor into a deployed research
 | Evidence refinement | Added labeled columns, visible calculations and source checks | Contextual relevance rose by 23.38 points in matched scoring |
 | Deployment | Moved the application to Hyderabad and enabled confirmed alerts | Public dashboard, live data, reports and PDF access verified |
 | Provider resilience | Added per-key rotation, cooldowns and bounded failover | Shared quotas can still cause fallback |
-| Results dashboard | Added year filters and hourly listing checks | 24 tests passed. Two historical openings verified against NSE |
+| Results dashboard | Added year filters and hourly listing checks | Two historical openings verified against NSE |
+| Observability | Added MLflow and separate cooldowns for each operation | 26 tests passed. Verified report, chat and provider events |
 
 ### Where additional work has the most value
 
@@ -275,7 +281,7 @@ The project evolved from a historical listing predictor into a deployed research
 
 **Broader questions** — Add independent examples covering litigation, use of proceeds, management changes, conflicting tables, unsupported requests and cross-company comparisons. Track citation accuracy and appropriate abstention alongside judge scores.
 
-**Operations** — Monitor stale feeds, provider errors, tail latency and scheduled delivery outcomes. Define a retention period for uploads and conversations. Verify billing and quota limits before expanding usage.
+**Operations** — Review provider errors and tail latency in MLflow. Check stale feeds and scheduled delivery separately. Define a retention period for uploads and conversations. Verify billing and quota limits before expanding usage.
 
 ### Conclusion
 

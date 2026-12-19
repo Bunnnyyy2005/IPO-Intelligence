@@ -78,3 +78,11 @@ The [Dockerfile](../Dockerfile) builds the API and frontend. It excludes the dat
 - `~/ipo-auth.env` provides `IPO_HOST` for Caddy. DNS must point to the host, with ports 80 and 443 available for HTTPS.
 - `~/ipo-runtime.env` supplies the provider arrays, `PUBLIC_URL` including HTTPS, Neon `DATABASE_URL`, `SMTP_USER`, `SMTP_PASSWORD` and `IPO_SCHEDULER=1` for alerts. Use one scheduler worker. Local email alerts are optional.
 - Verify `/api/health`, `/api/catalog`, `/api/ipos` and `/api/results`. Then check a new report, citation links, PDF download and browser isolation. Keep database records and runtime directories private.
+
+### Private MLflow monitoring
+
+Run `sh deploy/mlflow.sh` once on the Docker host. Set `IPO_MLFLOW_URL=http://ipo-mlflow:5000` in the private runtime file before starting the API. Omit it to disable tracking. The SQLite store lives in `~/ipo-mlflow`. Keep port 5000 private. Connect with `ssh -N -L 127.0.0.1:5050:127.0.0.1:5000 user@host` and open http://127.0.0.1:5050.
+
+In **IPO Intelligence**, filter by `tags.environment = 'production'` to exclude verification calls. Each provider attempt, cache hit, report or question records metadata such as operation, provider, one-based key slot, outcome, latency and attempt number. The bounded queue can drop events during outages. No prompts, answers, documents or keys are sent to MLflow.
+
+Authentication failures tagged `ACCOUNT_STATE_INVALID` isolate the credential across operations for 24 hours. Restore the account or replace that entry in the private provider array and recreate the API container. A replacement key has a new fingerprint. Rate limits and service outages have separate cooldowns per operation.

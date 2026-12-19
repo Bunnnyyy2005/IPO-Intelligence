@@ -17,11 +17,13 @@ Live estimates use completed bidding days when available. Intraday demand is dis
 
 ## How it works
 
-![Architecture showing how FastAPI connects offer data, forecasts, prospectus retrieval, reports and optional alerts](docs/architecture.svg)
+![Architecture showing how FastAPI connects offer data, forecasts, prospectus retrieval, reports, alerts and private MLflow monitoring](docs/architecture.svg)
 
 - **Forecasts** combine issue terms, demand, market history and filing features. PyTorch models and tree ensembles estimate the listing return. A separate classifier can disagree with its sign.
 - **Filing research** uses GraphRAG to find supporting passages. A local calculator handles supported financial comparisons. Other questions can use Groq, Google, OpenRouter or NVIDIA.
 - **Delivery** uses a plain HTML, CSS and JavaScript dashboard, FastAPI, downloadable reports and optional confirmed email subscriptions.
+- **Provider routing** rotates eligible keys and handles chat, embedding and reranking failures separately. Chat can continue during a reranking outage.
+- **[MLflow monitoring](docs/setup.md#private-mlflow-monitoring)** records latency, retries, cache hits and fallback outcomes on a private server. Prompts, answers and credentials stay out of MLflow.
 
 ## Results at a glance
 
@@ -60,6 +62,6 @@ Open [localhost:8015](http://127.0.0.1:8015/). A fresh clone includes the catalo
 | [frontend](frontend/) | Dashboard and optional Node.js launcher |
 | [data](data/) · [scripts](scripts/) | Split records, filing indexes, source notes and data preparation |
 | [evaluation](evaluation/) · [tests](tests/) | Benchmarks, DeepEval scoring and regression tests |
-| [deploy](deploy/) · [docs](docs/) | Container configuration, architecture and project report |
+| [deploy](deploy/) · [docs](docs/) | Container configuration, MLflow setup, architecture and project report |
 
 For education and research. Forecasts can be wrong. Check the filing, market conditions and risks before making financial decisions.

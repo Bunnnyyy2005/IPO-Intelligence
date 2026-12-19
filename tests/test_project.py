@@ -322,3 +322,45 @@ def test_results_replay():
     assert len(rows)==827 and rows==sorted(rows)
     assert [sum(r[4]==part for r in rows) for part in ('train','validation','test')]==[727,50,50]
     assert all(np.isfinite(r[2:4]).all() for r in rows)
+
+def test_google_quarantine_and_model_isolation(tmp_path,monkeypatch):
+    import httpx
+    from backend import providers as p
+    monkeypatch.delenv('IPO_OFFLINE')
+    monkeypatch.setattr(p,'CACHE',tmp_path)
+    monkeypatch.setattr(p,'keys',lambda _:['first','second','third'])
+    monkeypatch.setitem(p.state,'GOOGLE',dict(index=0,until=0,requests=0))
+    calls=[]
+    def invoke(k):
+        calls.append(k)
+        if k=='third':return 'yes'
+        response=httpx.Response(401 if k=='first' else 429,request=httpx.Request('POST','https://example.org'),
+                                json={'error':{'details':[{'reason':'ACCOUNT_STATE_INVALID' if k=='first' else 'LIMIT'}]}})
+        try:response.raise_for_status()
+        except httpx.HTTPStatusError as e:raise ValueError('wrapped') from e
+    assert p.route('GOOGLE','embed1',invoke,'embedding')=='yes'
+    assert calls==['first','second','third']
+    assert p.route('GOOGLE','chat1',lambda k:k)=='second'
+    monkeypatch.setitem(p.state,'GOOGLE',dict(index=0,until=0,requests=0))
+    assert p.route('GOOGLE','chat2',lambda k:k)=='second'
+    assert 'first' not in json.dumps(p.health())
+
+def test_service_circuit_and_telemetry(tmp_path,monkeypatch):
+    import httpx
+    from backend import providers as p
+    monkeypatch.delenv('IPO_OFFLINE')
+    monkeypatch.setattr(p,'CACHE',tmp_path)
+    monkeypatch.setattr(p,'keys',lambda _:['credential-a','credential-b'])
+    monkeypatch.setitem(p.state,'NVIDIA',dict(index=0,until=0,requests=0))
+    observed=[]
+    monkeypatch.setattr(p,'observe',lambda *a,**kw:observed.append(a))
+    def fail(k):
+        httpx.Response(400,request=httpx.Request('POST','https://example.org'),
+                       json={'detail':'DEGRADED function cannot be invoked'}).raise_for_status()
+    assert p.route('NVIDIA','private question',fail,'rerank') is None
+    assert p.route('NVIDIA','another',fail,'rerank') is None
+    assert p.state['NVIDIA']['requests']==1
+    assert p.route('NVIDIA','chat',lambda k:'private answer')=='private answer'
+    assert p.route('NVIDIA','chat',fail)=='private answer'
+    assert [v[2] for v in observed]==['SERVICE_DEGRADED','cooldown','ok','cache']
+    assert 'private' not in str(observed) and 'credential' not in str(observed)

@@ -341,6 +341,21 @@ workflow=flow.compile()
 from concurrent.futures import ThreadPoolExecutor
 cloud_pool=ThreadPoolExecutor(3)
 def ask(rows,q,cloud,context=''):
+    import time
+    from backend.tracking import observe
+    start=time.monotonic()
+    operation='report' if q.startswith('Investigate business, governance, revenue trend,') else 'question'
+    try:
+        result=_ask(rows,q,cloud,context)
+    except Exception:
+        observe(operation,'pipeline','error',time.monotonic()-start)
+        raise
+    provider=result['provider']
+    outcome='fallback' if provider=='local' and cloud else 'local' if provider not in providers.models else 'ok'
+    observe(operation,provider,outcome,time.monotonic()-start)
+    return result
+
+def _ask(rows,q,cloud,context=''):
     from backend.financial import financial_answer
     result=financial_answer(rows,q,lookup)
     if result:return result

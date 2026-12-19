@@ -77,7 +77,7 @@ def results():
     data['history']=history()
     return data
 @app.get('/api/health')
-def health():return dict(providers=providers.state,indexed=sum((CACHE/(k+'.json.gz')).exists() for k in catalog),total=len(catalog))
+def health():return dict(providers=providers.health(),indexed=sum((CACHE/(k+'.json.gz')).exists() for k in catalog),total=len(catalog))
 @app.get('/api/gold')
 def gold():return [json.loads(s) for s in (DATA/'gold.jsonl').read_text().splitlines()]
 def prediction(r,confirmed):
