@@ -33,7 +33,7 @@ The best evidence of improved performance is narrower than a guarantee of profit
 
 ## From an offer to a research note
 
-The dashboard exposes three views. Live IPOs lists open offers. Analyze runs a job for a selected company or supplied filing. Results displays previously computed evaluation summaries.
+The dashboard exposes three views. Live IPOs lists open offers. Analyze runs a job for a selected company or supplied filing. Results shows fixed benchmarks and a growing chart of predicted and observed listing gains.
 
 ![IPO Intelligence architecture](architecture.svg)
 
@@ -182,6 +182,8 @@ Contextual relevance asks how much retrieved information helps with the question
 
 All 400 cited excerpts matched their expected issuer, page and row. Decimal arithmetic reproduced 400 intermediate values and 200 final results to six decimals. Recall at five was 100%. Precision at five was 40%, the maximum when only two rows are marked relevant and the denominator is fixed at five.
 
+The dashboard shows a separate multi-hop retrieval benchmark with 200 comparisons. Precision at five was 69.20% and recall at five was 86.50%. Recall at ten reached 86.62% and mean reciprocal rank was 0.995.
+
 The evaluator sees labeled calculations alongside extracted values. Its faithfulness score therefore includes calculator evidence. The separate source checks guard against arithmetic errors. Provider availability changes which judges respond, so small differences can reflect judge variation.
 
 ### Limits of the benchmark
@@ -212,6 +214,10 @@ The router uses the next eligible credential for each uncached request. It skips
 3. Once the batch is complete, the service selects the highest gain strictly above 20%. A gain of exactly 20% does not qualify. With no qualifying offer, the service sends no recommendation.
 4. A recipient must confirm an emailed link within 30 minutes. Neon PostgreSQL holds subscription and delivery records. A private MCP mail process uses SMTP to send the educational note and PDF, including an unsubscribe link.
 
+### Tracking newly listed IPOs
+
+The chart covers 827 historical offers, including 727 training replays. For new issues an hourly check pairs the last saved 3 PM forecast with the NSE final issue price and listing-day open. An unmatched offer waits for verified data. The chart offers individual listings, yearly means and a year filter. New observations leave the original benchmark unchanged.
+
 ### Operational boundaries
 
 Public filings can use external providers. Uploaded filings require consent for external processing. The server retains jobs and cached responses on disk. Browser isolation does not provide automatic deletion. Service availability depends on Azure credits, provider limits and upstream exchange and filing access. A configured scheduler alone cannot confirm future email delivery.
@@ -228,6 +234,7 @@ The repository separates source code and structured research inputs from generat
 | backend/ingestion.py and features.py | Page extraction, filing features, historical peers and market cutoffs |
 | backend/live.py and subscriptions.py | Active NSE issues, SEBI filing lookup and completed demand |
 | backend/model.py | ANN, Fusion, DemandGRU, model blending and direction |
+| backend/history.py | Historical replay, saved forecasts and NSE listing matches |
 | backend/graphrag.py and financial.py | Graph retrieval, citations and deterministic arithmetic |
 | backend/providers.py and report.py | Cloud routing and generation of research notes |
 | backend/accounts.py and alerts.py | Browser isolation, subscriber consent, scheduling and mail |
@@ -259,11 +266,12 @@ The project evolved from a historical listing predictor into a deployed research
 | Calculation support | Moved four supported operations to a local calculator | All 200 expected results reproduced |
 | Evidence refinement | Added labeled columns, visible calculations and source checks | Contextual relevance rose by 23.38 points in matched scoring |
 | Deployment | Moved the application to Hyderabad and enabled confirmed alerts | Public dashboard, live data, reports and PDF access verified |
-| Provider resilience | Added per-key rotation, cooldowns and bounded failover | 21 automated tests passed. Shared quotas can still cause fallback |
+| Provider resilience | Added per-key rotation, cooldowns and bounded failover | Shared quotas can still cause fallback |
+| Results dashboard | Added year filters and hourly listing checks | 24 tests passed. Two historical openings verified against NSE |
 
 ### Where additional work has the most value
 
-**Prospective evaluation** — Save dated forecasts before listings occur. Compare against simple baselines and record absolute error, balanced direction accuracy and interval coverage. A larger untouched sample would clarify how well performance transfers to new issues.
+**Prospective evaluation** — Use the saved pre-listing forecasts to compare against simple baselines and record absolute error, balanced direction accuracy and interval coverage. A larger untouched sample would clarify how well performance transfers to new issues.
 
 **Broader questions** — Add independent examples covering litigation, use of proceeds, management changes, conflicting tables, unsupported requests and cross-company comparisons. Track citation accuracy and appropriate abstention alongside judge scores.
 

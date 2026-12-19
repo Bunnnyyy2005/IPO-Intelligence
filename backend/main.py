@@ -15,13 +15,15 @@ from threading import Lock
 from contextlib import asynccontextmanager
 from backend import accounts
 from backend.alerts import schedule
+from backend.history import history,watch
 @asynccontextmanager
 async def lifespan(app):
     accounts.init()
-    task=asyncio.create_task(schedule()) if os.getenv('IPO_SCHEDULER')=='1' else None
+    tasks=[asyncio.create_task(f()) for f in (schedule,watch)] if os.getenv('IPO_SCHEDULER')=='1' else []
     try:yield
     finally:
-        if task:task.cancel()
+        for task in tasks:task.cancel()
+    await asyncio.gather(*tasks,return_exceptions=True)
 
 app=FastAPI(title='IPO Intelligence',lifespan=lifespan)
 app.middleware('http')(accounts.guard)
@@ -65,10 +67,15 @@ def load(id,owner=None):
 def issues(refresh:bool=False):return live(refresh)
 @app.get('/api/catalog')
 def known():return [{**{k:v for k,v in r.items() if k in fields+['id','company','sector','subscription_as_of_ist','listing_date','review_note']},**offer_dates(r)} for r in catalog.values()]
+@app.get('/api/listing-history')
+def listing_history():return history()
 @app.get('/api/results')
 def results():
-    files=dict(results='scores',evaluation='evaluation',retrieval='retrieval',daily='daily',blend='blend',multi='multi',direction='direction')
-    return {k:json.loads(f.read_text()) if f.exists() else None for k,name in files.items() for f in [METRICS/(name+'.json')]}
+    files=dict(results='scores',evaluation='evaluation',retrieval='retrieval',daily='daily',blend='blend',multi='multi',direction='direction',grounded='grounded',chat='chat')
+    data={k:json.loads(f.read_text('utf8')) if f.exists() else None for k,name in files.items() for f in [METRICS/(name+'.json')]}
+    data['chat']=(data['chat'] or {}).get('scores')
+    data['history']=history()
+    return data
 @app.get('/api/health')
 def health():return dict(providers=providers.state,indexed=sum((CACHE/(k+'.json.gz')).exists() for k in catalog),total=len(catalog))
 @app.get('/api/gold')

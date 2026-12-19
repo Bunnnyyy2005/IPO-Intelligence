@@ -9,7 +9,9 @@ An educational research dashboard for Indian Mainboard IPOs. It estimates the fi
 1. Choose an open offer in **Live IPOs** or select a listed company in **Analyze**.
 2. Review the issue terms, subscription history and estimated gain. Download the research note as a PDF.
 3. Ask **“Who was the CEO at the time of filing?”** or **“What is the percentage change in total assets from column three to column one?”** Open a citation to check the source.
-4. Use **Results** to explore historical model performance.
+4. Open **Results** for stage-by-stage forecasts, current DeepEval scores, evidence retrieval and the interactive listing chart. Select a year, switch to yearly averages, or point to a company to compare predicted and actual gains.
+
+The chart starts with 827 historical estimates, including 727 training replays. For new Mainboard offers the service pairs the last saved 3 PM IST forecast during bidding with the [NSE](https://www.nseindia.com/market-data/all-upcoming-issues-ipo) issue price and listing-day open. It checks hourly and skips offers without a saved forecast or confirmed price. New points do not alter benchmark scores.
 
 Live estimates use completed bidding days when available. Intraday demand is displayed separately. An optional email alert sends the highest qualifying estimate above 20% after the daily 3 PM IST check.
 
@@ -30,6 +32,8 @@ Live estimates use completed bidding days when available. Intraday demand is dis
 | Financial calculations | 200 / 200 | Four automatically generated question types |
 | DeepEval faithfulness | 88.60% | All 200 financial answers |
 | DeepEval contextual relevance | 79.76% | Same 200 answers |
+| DeepEval answer relevance | 93.78% | Same 200 answers |
+| Precision@5 / Recall@5 | 69.20% / 86.50% | Separate 200 multi-hop comparisons |
 
 [Machine-readable results](docs/results.json)
 

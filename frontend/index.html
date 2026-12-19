@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IPO Intelligence</title><link rel="stylesheet" href="/style.css?v=9"></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IPO Intelligence</title><link rel="stylesheet" href="/style.css?v=10"></head>
 <body><header><strong><span>↗</span> IPO Intelligence</strong><nav><button>Live IPOs</button><button>Analyze</button><button>Results</button></nav></header>
 <main><form id="alerts">
 <div><label for="email">Get notified about promising IPOs</label><small>At 3 PM IST, we check for the highest estimated listing gain above 20%. Get the report by email.</small></div>
@@ -9,4 +9,4 @@
 <section hidden><label>RESEARCH WORKSPACE</label><h1>Analyze an IPO</h1><div class="columns"><article><form id="entry"><h2>Offer details</h2><select id="catalog" aria-label="Historical filing"></select><div id="fields"></div><p id="hint"></p><label>Red herring prospectus<input type="file" name="pdf" accept=".pdf"></label><button class="primary">Analyze IPO ↗</button></form></article>
 <div><article hidden id="terms"></article><article id="forecast"><label>LISTING FORECAST</label><h2>Start with a filing</h2><p>Choose a historical offer or upload a PDF. Selecting an offer starts analysis automatically. Live forecasts use completed bidding days when available.</p></article><div id="report"></div>
 <article id="conversation" hidden><h2>Ask about the filing</h2><select id="compare" aria-label="Compare issuer"></select><div id="messages"></div><form id="chat" class="line"><input required maxlength="1500" placeholder="Compare revenue and debt…" aria-label="Question"><button>Ask ↗</button></form></article></div></div></section>
-<section hidden><label>MODEL LAB</label><h1>Held-out results</h1><div id="metrics"></div></section><footer>IPO Intelligence &nbsp; / &nbsp; Research only · Forecasts may be inaccurate</footer></main><script src="/app.js?v=9"></script></body></html>
+<section hidden id="metrics" aria-label="Results"></section><footer>IPO Intelligence &nbsp; / &nbsp; Research only · Forecasts may be inaccurate</footer></main><script src="/results.js?v=10"></script><script src="/app.js?v=10"></script></body></html>

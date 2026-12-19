@@ -19,7 +19,7 @@
 <text x="422" y="157" font-size="19" fill="#d4ebfc">Caddy HTTPS  ·  Job queue</text>
 <rect x="780" y="80" width="304" height="104" rx="12" fill="#204059" stroke="#417493"/>
 <text x="802" y="120" font-weight="bold" font-size="24" fill="#ffffff">Source data</text>
-<text x="802" y="157" font-size="19" fill="#d4ebfc">NSE  ·  SEBI  ·  Archives</text>
+<text x="802" y="157" font-size="19" fill="#d4ebfc">NSE opens  ·  SEBI  ·  Archives</text>
 <rect x="36" y="260" width="504" height="145" rx="12" fill="#133d56" stroke="#417493"/>
 <text x="58" y="300" font-weight="bold" font-size="24" fill="#ffffff">Listing forecast</text>
 <text x="58" y="337" font-size="19" fill="#d4ebfc">Offer terms, demand, market and RHP features</text><text x="58" y="373" font-size="19" fill="#6ce7fa">Fusion  ·  DemandGRU  ·  Tree ensemble</text>
@@ -27,7 +27,7 @@
 <text x="602" y="300" font-weight="bold" font-size="24" fill="#ffffff">Filing research</text>
 <text x="602" y="337" font-size="19" fill="#d4ebfc">Page text, financial rows and issuer graph</text><text x="602" y="373" font-size="19" fill="#6ce7fa">Hybrid retrieval  ·  Calculator  ·  LLMs</text>
 <rect x="36" y="452" width="504" height="82" rx="12" fill="#204059" stroke="#417493"/>
-<text x="58" y="501" font-weight="bold" font-size="24" fill="#ffffff">Return, direction and PDF</text>
+<text x="58" y="501" font-weight="bold" font-size="24" fill="#ffffff">Return, direction and listing history</text>
 
 <rect x="580" y="452" width="504" height="82" rx="12" fill="#204059" stroke="#417493"/>
 <text x="602" y="501" font-weight="bold" font-size="24" fill="#ffffff">Cited answers and PDF evidence</text>

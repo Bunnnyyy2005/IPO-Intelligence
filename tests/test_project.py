@@ -270,3 +270,55 @@ def test_citations_and_amounts(monkeypatch):
     assert g.supported_figures('Revenue of 1,540.20 [1].','Revenue 1540.20','')
     assert not g.supported_figures('Revenue grew 60% [1].','Revenue grew 60 million','')
     assert not g.supported_figures('Net loss -40 [1].','Net gain 40','')
+
+
+
+def test_listing_history(tmp_path,monkeypatch):
+    from backend import history as h
+    monkeypatch.setattr(h,'JOBS',tmp_path)
+    monkeypatch.setattr(h,'SETTLED',tmp_path/'listed.json')
+    def save(day,gain):
+        issue=dict(symbol='EXAMPLE',company='Example Ltd',application_date='2026-12-28',subscription_close_date='2026-12-30')
+        pred={'default':'Hybrid','Hybrid':{'gain':gain}}
+        (tmp_path/(day+'-issuer.daily')).write_text(json.dumps(dict(snapshot=dict(issue=issue,prediction=pred))))
+    save('2026-12-28',1)
+    save('2026-12-30',12.45)
+    save('2027-01-04',91)
+    key='EXAMPLE|2026-12-28'
+    assert not h.pending('2026-12-30',{})
+    assert h.pending('2027-01-05',{})=={key:('2026-12-30','Example Ltd',12.45)}
+    issue=dict(symbol='EXAMPLE',ipoStartDate='28-DEC-2026',ipoEndDate='30-DEC-2026',
+               listingDate='04-JAN-2027',securityType='Equity',issuePrice=' 200')
+    prices='SYMBOL, SERIES, DATE1, OPEN_PRICE, CLOSE_PRICE\nEXAMPLE, EQ, 04-Jan-2027, 180, 300\n'
+    def exchange(offers,today):return h.match(offers,[issue],lambda day:prices,today)
+    monkeypatch.setattr(h,'exchange',exchange)
+    h.refresh('2027-01-03')
+    assert not h.listed()
+    h.refresh('2027-01-04')
+    assert h.listed()[key]==['2027-01-04','Example Ltd',-10,12.45,'Forecast saved 2026-12-30']
+    save('2026-12-30',98)
+    h.refresh('2027-01-05')
+    assert len(h.listed())==1 and h.history()[-1][3]==12.45
+    with TestClient(app) as client:
+        assert client.get('/api/listing-history').json()[-1]==h.listed()[key]
+        assert client.get('/api/results').json()['history'][-1]==h.listed()[key]
+
+def test_listing_rejects_bad_matches():
+    from backend.history import match
+    offers={'X|2026-12-01':('2026-12-03','Issuer',14)}
+    rec=dict(symbol='X',ipoStartDate='01-DEC-2026',ipoEndDate='03-DEC-2026',
+             listingDate='08-DEC-2026',securityType='Equity',issuePrice='100')
+    header='SYMBOL, SERIES, DATE1, OPEN_PRICE\n'
+    row='X, EQ, 08-Dec-2026, 120\n'
+    for r in [dict(rec,securityType='SME'),dict(rec,ipoStartDate='02-DEC-2026'),
+              dict(rec,issuePrice='-'),dict(rec,listingDate='-'),dict(rec,issuePrice='0')]:
+        assert not match(offers,[r],lambda _:header+row,'2026-12-10')
+    for invalid in ['',row+row,row.replace('08-','09-'),row.replace('120','NaN'),row.replace('EQ','SM')]:
+        assert not match(offers,[rec],lambda _:header+invalid,'2026-12-10')
+
+def test_results_replay():
+    from backend.history import replay
+    rows=replay()
+    assert len(rows)==827 and rows==sorted(rows)
+    assert [sum(r[4]==part for r in rows) for part in ('train','validation','test')]==[727,50,50]
+    assert all(np.isfinite(r[2:4]).all() for r in rows)

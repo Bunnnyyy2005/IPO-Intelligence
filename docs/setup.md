@@ -30,15 +30,25 @@ python -m backend.model
 python -m backend.model --daily
 python -m backend.model --blend
 python -m backend.model --direction
+python -m backend.history
 python -m evaluation.retrieval
 python -m evaluation.retrieval --multi
 python -m evaluation.answers --deep
 python -m evaluation.chat
 python -m pytest -q tests
 node --check frontend/app.js
+node --check frontend/results.js
 ```
 
 The neural weights, daily model, blend and classifiers are written under `artifacts/models/`. The application reads generated scores from `artifacts/metrics/`. Rebuild the indexes after replacing any PDFs. Restart the server after rebuilding. The optional `python -m evaluation.benchmark` regenerates and replaces `data/gold.jsonl` using the local filing text. Preserve the checked-in bank for matched comparisons.
+
+## Listing history
+
+The checked-in `data/processed/listing_history.json` contains the 827 historical points. Regenerate it with `python -m backend.history` after retraining the closing blend. The builder checks the final 100 predictions against the saved evaluation. The Results tables also need the model metrics, multi-hop retrieval file, chat regression summary and complete DeepEval scores from the `grounded` run. Publish a verified run summary as `artifacts/metrics/grounded.json` if using another run name.
+
+Keep one worker with `IPO_SCHEDULER=1` and persistent `artifacts/jobs` storage. At startup and once per hour the updater reads scheduled `.daily` snapshots, ignoring interactive jobs. It joins the symbol and offer start date to the NSE public past issues feed, then matches the EQ symbol and listing date in the NSE daily full securities file. The last eligible forecast is retained. Missing or ambiguous prices stay pending. The final issue price can differ from the forecast's upper band.
+
+The server atomically stores new matched points in `artifacts/jobs/listed.json` and never rewrites a settled forecast. Back up the jobs volume. The public `/api/listing-history` returns only date, issuer, actual gain, forecast gain and sample or forecast date. Results reads the series on open and checks for updates every 15 minutes while visible. Tests cover mismatches, late data, repeat processing and year rollover.
 
 ## Hosted services and consent
 

@@ -222,5 +222,31 @@
         "n": 200
       }
     }
+  },
+  "retrieval": {
+    "recall@5": 0.865,
+    "recall@10": 0.8662,
+    "precision@5": 0.692,
+    "precision@10": 0.3465,
+    "all@10": 0.555,
+    "mrr": 0.995,
+    "search_ms": 371.8452,
+    "precision@2": 0.995,
+    "count": 200,
+    "training_ipos": 727,
+    "heldout_ipos": 100
+  },
+  "calculations": {
+    "numeric": 1.0,
+    "total": 200,
+    "seconds": 0.3507,
+    "p95_seconds": 0.63
+  },
+  "historical_chart": {
+    "rows": 827,
+    "replays": 727,
+    "validation": 50,
+    "test": 50,
+    "series": "data/processed/listing_history.json"
   }
 }
